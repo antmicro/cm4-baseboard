@@ -9668,7 +9668,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Mechanical model for M2 2280 2.5mm module"
 			(at 234.95 121.92 0)
 			(effects
 				(font
