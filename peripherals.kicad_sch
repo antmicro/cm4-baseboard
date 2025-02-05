@@ -18131,7 +18131,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "antmicro-footprints:"
+		(property "Footprint" "antmicro-footprints:L_0603_1608Metric"
 			(at 323.85 130.81 0)
 			(effects
 				(font
@@ -18153,7 +18153,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Template for inductors"
 			(at 309.88 123.19 0)
 			(effects
 				(font
@@ -21447,7 +21447,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "antmicro-footprints:"
+		(property "Footprint" "antmicro-footprints:L_0603_1608Metric"
 			(at 323.85 115.57 0)
 			(effects
 				(font
@@ -21469,7 +21469,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Template for inductors"
 			(at 309.88 107.95 0)
 			(effects
 				(font
