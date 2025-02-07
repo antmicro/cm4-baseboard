@@ -49,7 +49,7 @@
         "silk_text_upright": false,
         "zones": {
           "45_degree_only": true,
-          "min_clearance": 0.15
+          "min_clearance": 0.05
         }
       },
       "diff_pair_dimensions": [
@@ -237,7 +237,7 @@
           "drill": 0.1
         },
         {
-          "diameter": 0.5,
+          "diameter": 0.45,
           "drill": 0.15
         },
         {
@@ -247,6 +247,14 @@
         {
           "diameter": 0.5,
           "drill": 0.15
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.15
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.2
         },
         {
           "diameter": 0.65,
