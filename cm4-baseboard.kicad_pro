@@ -49,7 +49,7 @@
         "silk_text_upright": false,
         "zones": {
           "45_degree_only": true,
-          "min_clearance": 0.2
+          "min_clearance": 0.15
         }
       },
       "diff_pair_dimensions": [
@@ -59,7 +59,10 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        "courtyards_overlap|81266911|119963243|82a4bbd6-bd42-406e-add8-960c950758fb|9d98a974-9720-4189-8e51-5081b0cfe0c1",
+        "courtyards_overlap|81846215|120276500|5d50e447-ab9c-447b-9d74-05e178b32fef|9d98a974-9720-4189-8e51-5081b0cfe0c1"
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
