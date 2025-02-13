@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "CM4 Baseboard")
-		(date "2024-09-13")
-		(rev "1.0.5")
+		(date "2025-02-13")
+		(rev "1.0.6")
 		(company "Antmicro Ltd")
 		(comment 1 "www.antmicro.com")
 	)
@@ -11653,7 +11653,6 @@
 	)
 	(label "ETHERNET.LED_ACT"
 		(at 224.79 76.2 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11664,7 +11663,6 @@
 	)
 	(label "PAIR_12"
 		(at 160.02 78.74 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11675,7 +11673,6 @@
 	)
 	(label "ETHERNET.D0_P"
 		(at 154.94 50.8 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11686,7 +11683,6 @@
 	)
 	(label "PAIR_36"
 		(at 160.02 81.28 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11697,7 +11693,6 @@
 	)
 	(label "POE_ACTIVE"
 		(at 273.05 232.41 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11708,7 +11703,6 @@
 	)
 	(label "TPL"
 		(at 179.07 195.58 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11719,7 +11713,6 @@
 	)
 	(label "PAIR_36"
 		(at 58.42 187.96 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11730,7 +11723,6 @@
 	)
 	(label "POE_ACTIVE"
 		(at 255.27 207.01 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11741,7 +11733,6 @@
 	)
 	(label "ETHERNET.LED_LINK"
 		(at 224.79 81.28 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11752,7 +11743,6 @@
 	)
 	(label "REF"
 		(at 154.94 218.44 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11763,7 +11753,6 @@
 	)
 	(label "CLSA"
 		(at 143.51 200.66 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11774,7 +11763,6 @@
 	)
 	(label "PG"
 		(at 180.34 213.36 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11785,7 +11773,6 @@
 	)
 	(label "POE_ACTIVE"
 		(at 199.39 213.36 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11796,7 +11783,6 @@
 	)
 	(label "ETHERNET.D1_P"
 		(at 154.94 55.88 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11807,7 +11793,6 @@
 	)
 	(label "PAIR_78"
 		(at 58.42 208.28 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11818,7 +11803,6 @@
 	)
 	(label "DEN"
 		(at 154.94 195.58 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11829,7 +11813,6 @@
 	)
 	(label "ETHERNET.D0_N"
 		(at 154.94 53.34 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11840,7 +11823,6 @@
 	)
 	(label "ETHERNET.D2_P"
 		(at 154.94 60.96 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11851,7 +11833,6 @@
 	)
 	(label "~{BT}"
 		(at 179.07 198.12 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11862,7 +11843,6 @@
 	)
 	(label "ETHERNET.D3_P"
 		(at 154.94 66.04 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11873,7 +11853,6 @@
 	)
 	(label "ETHERNET.D1_N"
 		(at 154.94 58.42 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11884,7 +11863,6 @@
 	)
 	(label "ETHERNET.D3_N"
 		(at 154.94 68.58 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11895,7 +11873,6 @@
 	)
 	(label "TPH"
 		(at 179.07 193.04 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11906,7 +11883,6 @@
 	)
 	(label "CLSB"
 		(at 148.59 203.2 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11917,7 +11893,6 @@
 	)
 	(label "PAIR_12"
 		(at 58.42 177.8 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11928,7 +11903,6 @@
 	)
 	(label "PAIR_78"
 		(at 160.02 83.82 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11939,7 +11913,6 @@
 	)
 	(label "ETHERNET.D2_N"
 		(at 154.94 63.5 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11950,7 +11923,6 @@
 	)
 	(label "VSS"
 		(at 121.92 213.36 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11961,7 +11933,6 @@
 	)
 	(label "ULS-12_CTRL"
 		(at 288.29 194.31 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11972,7 +11943,6 @@
 	)
 	(label "PAIR_910"
 		(at 58.42 198.12 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11983,7 +11953,6 @@
 	)
 	(label "VDD"
 		(at 121.92 182.88 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11994,7 +11963,6 @@
 	)
 	(label "AMPS_CTL"
 		(at 154.94 215.9 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12005,7 +11973,6 @@
 	)
 	(label "MPS_DUTY"
 		(at 154.94 220.98 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12016,7 +11983,6 @@
 	)
 	(label "PAIR_910"
 		(at 160.02 86.36 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12028,7 +11994,6 @@
 	(hierarchical_label "~{POE EN}"
 		(shape input)
 		(at 309.88 232.41 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12040,7 +12005,6 @@
 	(hierarchical_label "POE_12V"
 		(shape output)
 		(at 372.11 182.88 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12052,7 +12016,6 @@
 	(hierarchical_label "ETHERNET{Ethernet}"
 		(shape bidirectional)
 		(at 137.16 39.37 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

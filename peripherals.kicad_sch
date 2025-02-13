@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "CM4 Baseboard")
-		(date "2024-09-13")
-		(rev "1.0.5")
+		(date "2025-02-13")
+		(rev "1.0.6")
 		(company "Antmicro Ltd")
 		(comment 1 "www.antmicro.com")
 	)
@@ -12461,7 +12461,6 @@
 	)
 	(label "I_{2}C1.SCL"
 		(at 161.29 39.37 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12472,7 +12471,6 @@
 	)
 	(label "GPIO.11"
 		(at 40.64 207.01 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12483,7 +12481,6 @@
 	)
 	(label "GPIO.16"
 		(at 59.69 222.25 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12494,7 +12491,6 @@
 	)
 	(label "GPIO.25"
 		(at 59.69 204.47 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12505,7 +12501,6 @@
 	)
 	(label "I_{2}C1.SDA"
 		(at 161.29 41.91 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12516,7 +12511,6 @@
 	)
 	(label "I_{2}C1.SCL"
 		(at 267.97 118.11 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12527,7 +12521,6 @@
 	)
 	(label "I_{2}C1.SDA"
 		(at 267.97 120.65 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12538,7 +12531,6 @@
 	)
 	(label "I_{2}C1.SDA"
 		(at 86.36 45.72 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12549,7 +12541,6 @@
 	)
 	(label "GPIO.7"
 		(at 59.69 209.55 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12560,7 +12551,6 @@
 	)
 	(label "GPIO.0{slash}SDA0"
 		(at 40.64 212.09 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12571,7 +12561,6 @@
 	)
 	(label "NFC.DWL_REQ"
 		(at 256.54 128.27 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12582,7 +12571,6 @@
 	)
 	(label "GPIO.21"
 		(at 59.69 227.33 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12593,7 +12581,6 @@
 	)
 	(label "GPIO.22"
 		(at 40.64 196.85 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12604,7 +12591,6 @@
 	)
 	(label "GPIO.18"
 		(at 180.34 175.26 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12615,7 +12601,6 @@
 	)
 	(label "GPIO.13/TXD5"
 		(at 40.64 219.71 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12626,7 +12611,6 @@
 	)
 	(label "GPIO.8/TXD4"
 		(at 59.69 207.01 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12637,7 +12621,6 @@
 	)
 	(label "GPIO.15/TXD0"
 		(at 59.69 189.23 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12648,7 +12631,6 @@
 	)
 	(label "GPIO.24"
 		(at 180.34 191.77 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12659,7 +12641,6 @@
 	)
 	(label "GPIO.AIN0"
 		(at 180.34 214.63 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12670,7 +12651,6 @@
 	)
 	(label "NFC.IRQ"
 		(at 256.54 111.76 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12681,7 +12661,6 @@
 	)
 	(label "GPIO.5/RXD3"
 		(at 40.64 214.63 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12692,7 +12671,6 @@
 	)
 	(label "GPIO.1{slash}SCL0"
 		(at 59.69 212.09 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12703,7 +12681,6 @@
 	)
 	(label "GPIO.2"
 		(at 128.27 168.91 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12714,7 +12691,6 @@
 	)
 	(label "GPIO.20"
 		(at 59.69 224.79 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12725,7 +12701,6 @@
 	)
 	(label "GPIO.0{slash}SDA0"
 		(at 128.27 210.82 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12736,7 +12711,6 @@
 	)
 	(label "GPIO.8/TXD4"
 		(at 180.34 207.01 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12747,7 +12721,6 @@
 	)
 	(label "GPIO.9/RXD4"
 		(at 128.27 205.74 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12758,7 +12731,6 @@
 	)
 	(label "GPIO.26"
 		(at 40.64 224.79 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12769,7 +12741,6 @@
 	)
 	(label "GPIO.24"
 		(at 59.69 199.39 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12780,7 +12751,6 @@
 	)
 	(label "GPIO.7"
 		(at 180.34 209.55 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12791,7 +12761,6 @@
 	)
 	(label "GPIO.10"
 		(at 128.27 193.04 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12802,7 +12771,6 @@
 	)
 	(label "GPIO.23"
 		(at 180.34 189.23 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12813,7 +12781,6 @@
 	)
 	(label "GPIO.5/RXD3"
 		(at 128.27 213.36 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12824,7 +12791,6 @@
 	)
 	(label "GPIO.17"
 		(at 40.64 191.77 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12835,7 +12801,6 @@
 	)
 	(label "I_{2}C1.SCL"
 		(at 86.36 43.18 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12846,7 +12811,6 @@
 	)
 	(label "GPIO.22"
 		(at 128.27 190.5 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12857,7 +12821,6 @@
 	)
 	(label "GPIO.23"
 		(at 59.69 196.85 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12868,7 +12831,6 @@
 	)
 	(label "I_{2}C1.SDA"
 		(at 86.36 107.95 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12879,7 +12841,6 @@
 	)
 	(label "VLED"
 		(at 158.75 106.68 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12890,7 +12851,6 @@
 	)
 	(label "GPIO.13/TXD5"
 		(at 128.27 227.33 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12901,7 +12861,6 @@
 	)
 	(label "GPIO.20"
 		(at 180.34 231.14 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12912,7 +12871,6 @@
 	)
 	(label "GPIO.AIN0"
 		(at 59.69 214.63 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12923,7 +12881,6 @@
 	)
 	(label "GPIO.1{slash}SCL0"
 		(at 180.34 212.09 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12934,7 +12891,6 @@
 	)
 	(label "GPIO.15/TXD0"
 		(at 180.34 172.72 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12945,7 +12901,6 @@
 	)
 	(label "GPIO.6"
 		(at 128.27 224.79 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12956,7 +12911,6 @@
 	)
 	(label "GPIO.AIN1"
 		(at 59.69 194.31 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12967,7 +12921,6 @@
 	)
 	(label "NFC.WKUP_REQ"
 		(at 256.54 106.68 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12978,7 +12931,6 @@
 	)
 	(label "GPIO.17"
 		(at 128.27 185.42 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12989,7 +12941,6 @@
 	)
 	(label "GPIO.4/TXD3"
 		(at 128.27 173.99 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13000,7 +12951,6 @@
 	)
 	(label "GPIO.18"
 		(at 59.69 191.77 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13011,7 +12961,6 @@
 	)
 	(label "GPIO.10"
 		(at 40.64 201.93 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13022,7 +12971,6 @@
 	)
 	(label "I_{2}C1.SCL"
 		(at 162.56 101.6 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13033,7 +12981,6 @@
 	)
 	(label "GPIO.6"
 		(at 40.64 217.17 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13044,7 +12991,6 @@
 	)
 	(label "I_{2}C1.SDA"
 		(at 162.56 104.14 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13055,7 +13001,6 @@
 	)
 	(label "GPIO.2"
 		(at 40.64 181.61 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13066,7 +13011,6 @@
 	)
 	(label "GPIO.4/TXD3"
 		(at 40.64 186.69 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13077,7 +13021,6 @@
 	)
 	(label "GPIO.AIN1"
 		(at 180.34 186.69 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13088,7 +13031,6 @@
 	)
 	(label "GPIO.27"
 		(at 128.27 187.96 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13099,7 +13041,6 @@
 	)
 	(label "GPIO.12/RXD5"
 		(at 59.69 217.17 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13110,7 +13051,6 @@
 	)
 	(label "GPIO.3"
 		(at 40.64 184.15 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13121,7 +13061,6 @@
 	)
 	(label "GPIO.26"
 		(at 128.27 232.41 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13132,7 +13071,6 @@
 	)
 	(label "GPIO.19"
 		(at 128.27 229.87 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13143,7 +13081,6 @@
 	)
 	(label "VLED"
 		(at 97.79 110.49 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13154,7 +13091,6 @@
 	)
 	(label "NFC.EN"
 		(at 256.54 101.6 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13165,7 +13101,6 @@
 	)
 	(label "GPIO.16"
 		(at 180.34 228.6 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13176,7 +13111,6 @@
 	)
 	(label "GPIO.9/RXD4"
 		(at 40.64 204.47 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13187,7 +13121,6 @@
 	)
 	(label "GPIO.14/RXD0"
 		(at 59.69 186.69 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13198,7 +13131,6 @@
 	)
 	(label "GPIO.27"
 		(at 40.64 194.31 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13209,7 +13141,6 @@
 	)
 	(label "GPIO.14/RXD0"
 		(at 180.34 170.18 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13220,7 +13151,6 @@
 	)
 	(label "GPIO.21"
 		(at 180.34 233.68 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13231,7 +13161,6 @@
 	)
 	(label "GPIO.11"
 		(at 128.27 208.28 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13242,7 +13171,6 @@
 	)
 	(label "I_{2}C1.SCL"
 		(at 86.36 105.41 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13253,7 +13181,6 @@
 	)
 	(label "GPIO.19"
 		(at 40.64 222.25 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13264,7 +13191,6 @@
 	)
 	(label "GPIO.25"
 		(at 180.34 194.31 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13275,7 +13201,6 @@
 	)
 	(label "GPIO.12/RXD5"
 		(at 180.34 226.06 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13286,7 +13211,6 @@
 	)
 	(label "GPIO.3"
 		(at 128.27 171.45 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13298,7 +13222,6 @@
 	(hierarchical_label "I_{2}C1{I_{2}C}"
 		(shape bidirectional)
 		(at 83.82 101.6 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13310,7 +13233,6 @@
 	(hierarchical_label "I_{2}C1{I_{2}C}"
 		(shape bidirectional)
 		(at 165.1 97.79 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13322,7 +13244,6 @@
 	(hierarchical_label "I_{2}C1{I_{2}C}"
 		(shape bidirectional)
 		(at 83.82 39.37 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13334,7 +13255,6 @@
 	(hierarchical_label "GPIO{GPIO}"
 		(shape bidirectional)
 		(at 163.83 166.37 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13346,7 +13266,6 @@
 	(hierarchical_label "I_{2}C1{I_{2}C}"
 		(shape bidirectional)
 		(at 163.83 35.56 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13358,7 +13277,6 @@
 	(hierarchical_label "GPIO{GPIO}"
 		(shape bidirectional)
 		(at 78.74 168.91 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13370,7 +13288,6 @@
 	(hierarchical_label "GPIO{GPIO}"
 		(shape bidirectional)
 		(at 111.76 165.1 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13382,7 +13299,6 @@
 	(hierarchical_label "I_{2}C1{I_{2}C}"
 		(shape bidirectional)
 		(at 266.7 116.84 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13394,7 +13310,6 @@
 	(hierarchical_label "NFC{NFC}"
 		(shape bidirectional)
 		(at 255.27 97.79 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "CM4 Baseboard")
-		(date "2024-09-13")
-		(rev "1.0.5")
+		(date "2025-02-13")
+		(rev "1.0.6")
 		(company "Antmicro Ltd")
 		(comment 1 "www.antmicro.com")
 	)
@@ -9109,7 +9109,6 @@
 	)
 	(label "DSICtrl.~{IRQ2}"
 		(at 125.73 229.87 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9120,7 +9119,6 @@
 	)
 	(label "HDMI.HPD"
 		(at 162.56 76.2 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9131,7 +9129,6 @@
 	)
 	(label "HDMI.SDA"
 		(at 162.56 83.82 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9142,7 +9139,6 @@
 	)
 	(label "DSI.D3_N"
 		(at 209.55 185.42 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9153,7 +9149,6 @@
 	)
 	(label "HDMI.SCL"
 		(at 162.56 81.28 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9164,7 +9159,6 @@
 	)
 	(label "DSICtrl.IRQ1"
 		(at 125.73 227.33 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9175,7 +9169,6 @@
 	)
 	(label "HDMI.CEC"
 		(at 229.87 78.74 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9186,7 +9179,6 @@
 	)
 	(label "DSICtrl.EN"
 		(at 255.27 210.82 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9197,7 +9189,6 @@
 	)
 	(label "HDMI.D1_N"
 		(at 229.87 50.8 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9208,7 +9199,6 @@
 	)
 	(label "DSICtrl.GPIO"
 		(at 255.27 218.44 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9219,7 +9209,6 @@
 	)
 	(label "HDMI.D2_N"
 		(at 229.87 43.18 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9230,7 +9219,6 @@
 	)
 	(label "DSI.D2_N"
 		(at 137.16 165.1 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9241,7 +9229,6 @@
 	)
 	(label "DSICtrl.EN"
 		(at 125.73 241.3 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9252,7 +9239,6 @@
 	)
 	(label "DSICtrl.GPIO"
 		(at 125.73 248.92 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9263,7 +9249,6 @@
 	)
 	(label "I_{2}C1.SDA"
 		(at 125.73 222.25 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9274,7 +9259,6 @@
 	)
 	(label "HDMI.CEC"
 		(at 162.56 78.74 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9285,7 +9269,6 @@
 	)
 	(label "HDMI.CLK_N"
 		(at 229.87 66.04 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9296,7 +9279,6 @@
 	)
 	(label "DSICtrl.~{IRQ2}"
 		(at 255.27 208.28 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9307,7 +9289,6 @@
 	)
 	(label "DSI.CLK_P"
 		(at 209.55 218.44 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9318,7 +9299,6 @@
 	)
 	(label "DSI.D3_N"
 		(at 137.16 160.02 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9329,7 +9309,6 @@
 	)
 	(label "I_{2}C1.SCL"
 		(at 255.27 203.2 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9340,7 +9319,6 @@
 	)
 	(label "DSI.D0_P"
 		(at 137.16 186.69 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9351,7 +9329,6 @@
 	)
 	(label "HDMI.D1_N"
 		(at 162.56 48.26 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9362,7 +9339,6 @@
 	)
 	(label "DSI.D0_P"
 		(at 209.55 210.82 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9373,7 +9349,6 @@
 	)
 	(label "DSI.CLK_P"
 		(at 137.16 200.66 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9384,7 +9359,6 @@
 	)
 	(label "HDMI.CLK_N"
 		(at 162.56 66.04 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9395,7 +9369,6 @@
 	)
 	(label "DSI.D0_N"
 		(at 137.16 184.15 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9406,7 +9379,6 @@
 	)
 	(label "I_{2}C1.SDA"
 		(at 255.27 200.66 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9417,7 +9389,6 @@
 	)
 	(label "HDMI.D0_N"
 		(at 229.87 58.42 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9428,7 +9399,6 @@
 	)
 	(label "SDA"
 		(at 256.54 73.66 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9439,7 +9409,6 @@
 	)
 	(label "HPD"
 		(at 252.73 81.28 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9450,7 +9419,6 @@
 	)
 	(label "HDMI.D0_P"
 		(at 229.87 55.88 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9461,7 +9429,6 @@
 	)
 	(label "HDMI.D1_P"
 		(at 162.56 45.72 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9472,7 +9439,6 @@
 	)
 	(label "HDMI.SCL"
 		(at 229.87 76.2 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9483,7 +9449,6 @@
 	)
 	(label "HDMI.D2_P"
 		(at 162.56 40.64 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9494,7 +9459,6 @@
 	)
 	(label "I_{2}C1.SCL"
 		(at 125.73 224.79 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9505,7 +9469,6 @@
 	)
 	(label "HDMI.D0_N"
 		(at 162.56 60.96 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9516,7 +9479,6 @@
 	)
 	(label "DSICtrl.IRQ1"
 		(at 255.27 205.74 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9527,7 +9489,6 @@
 	)
 	(label "HDMI.CLK_P"
 		(at 229.87 63.5 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9538,7 +9499,6 @@
 	)
 	(label "DSI.D1_P"
 		(at 137.16 181.61 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9549,7 +9509,6 @@
 	)
 	(label "HDMI.D0_P"
 		(at 162.56 58.42 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9560,7 +9519,6 @@
 	)
 	(label "DSI.D2_P"
 		(at 137.16 167.64 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9571,7 +9529,6 @@
 	)
 	(label "DSI.CLK_N"
 		(at 137.16 198.12 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9582,7 +9539,6 @@
 	)
 	(label "CEC"
 		(at 256.54 78.74 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9593,7 +9549,6 @@
 	)
 	(label "DSI.D2_N"
 		(at 209.55 193.04 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9604,7 +9559,6 @@
 	)
 	(label "DSICtrl.~{RST}"
 		(at 255.27 213.36 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9615,7 +9569,6 @@
 	)
 	(label "DSI.D3_P"
 		(at 137.16 162.56 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9626,7 +9579,6 @@
 	)
 	(label "DSI.D2_P"
 		(at 209.55 195.58 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9637,7 +9589,6 @@
 	)
 	(label "DSI.D1_N"
 		(at 137.16 179.07 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9648,7 +9599,6 @@
 	)
 	(label "DSI.D0_N"
 		(at 209.55 208.28 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9659,7 +9609,6 @@
 	)
 	(label "DSI.D3_P"
 		(at 209.55 187.96 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9670,7 +9619,6 @@
 	)
 	(label "HDMI.D2_P"
 		(at 229.87 40.64 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9681,7 +9629,6 @@
 	)
 	(label "HDMI.D2_N"
 		(at 162.56 43.18 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9692,7 +9639,6 @@
 	)
 	(label "SDA"
 		(at 252.73 73.66 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9703,7 +9649,6 @@
 	)
 	(label "DSICtrl.DIM"
 		(at 125.73 246.38 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9714,7 +9659,6 @@
 	)
 	(label "DSICtrl.DIM"
 		(at 255.27 215.9 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9725,7 +9669,6 @@
 	)
 	(label "CEC"
 		(at 252.73 78.74 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9736,7 +9679,6 @@
 	)
 	(label "SCL"
 		(at 256.54 71.12 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9747,7 +9689,6 @@
 	)
 	(label "HPD"
 		(at 256.54 83.82 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9758,7 +9699,6 @@
 	)
 	(label "DSICtrl.~{RST}"
 		(at 125.73 243.84 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9769,7 +9709,6 @@
 	)
 	(label "HDMI.HPD"
 		(at 229.87 81.28 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9780,7 +9719,6 @@
 	)
 	(label "DSI.D1_P"
 		(at 209.55 203.2 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9791,7 +9729,6 @@
 	)
 	(label "DSI.CLK_N"
 		(at 209.55 215.9 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9802,7 +9739,6 @@
 	)
 	(label "HDMI.SDA"
 		(at 229.87 73.66 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9813,7 +9749,6 @@
 	)
 	(label "SCL"
 		(at 252.73 76.2 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9824,7 +9759,6 @@
 	)
 	(label "HDMI.D1_P"
 		(at 229.87 48.26 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9835,7 +9769,6 @@
 	)
 	(label "HDMI.CLK_P"
 		(at 162.56 63.5 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9846,7 +9779,6 @@
 	)
 	(label "DSI.D1_N"
 		(at 209.55 200.66 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9858,7 +9790,6 @@
 	(hierarchical_label "DSI{DSI}"
 		(shape input)
 		(at 143.51 153.67 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9870,7 +9801,6 @@
 	(hierarchical_label "I_{2}C1{I_{2}C}"
 		(shape bidirectional)
 		(at 271.78 198.12 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9882,7 +9812,6 @@
 	(hierarchical_label "DSI{DSI}"
 		(shape input)
 		(at 203.2 180.34 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9894,7 +9823,6 @@
 	(hierarchical_label "HDMI{HDMI}"
 		(shape bidirectional)
 		(at 226.06 36.83 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9906,7 +9834,6 @@
 	(hierarchical_label "DSICtrl{DSICtrl}"
 		(shape bidirectional)
 		(at 142.24 224.79 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9918,7 +9845,6 @@
 	(hierarchical_label "I_{2}C1{I_{2}C}"
 		(shape bidirectional)
 		(at 142.24 219.71 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9930,7 +9856,6 @@
 	(hierarchical_label "HDMI{HDMI}"
 		(shape bidirectional)
 		(at 157.48 36.83 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9942,7 +9867,6 @@
 	(hierarchical_label "DSICtrl{DSICtrl}"
 		(shape bidirectional)
 		(at 271.78 203.2 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

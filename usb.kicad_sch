@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "CM4 Baseboard")
-		(date "2024-09-13")
-		(rev "1.0.5")
+		(date "2025-02-13")
+		(rev "1.0.6")
 		(company "Antmicro Ltd")
 		(comment 1 "www.antmicro.com")
 	)
@@ -20340,7 +20340,6 @@
 	)
 	(label "I2C_EN"
 		(at 378.46 83.82 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20351,7 +20350,6 @@
 	)
 	(label "AD_N"
 		(at 54.61 240.03 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20362,7 +20360,6 @@
 	)
 	(label "USBD_CC1"
 		(at 48.26 63.5 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20373,7 +20370,6 @@
 	)
 	(label "I_{2}C1.SCL"
 		(at 392.43 182.88 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20384,7 +20380,6 @@
 	)
 	(label "UART.0.TX"
 		(at 382.27 52.07 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20395,7 +20390,6 @@
 	)
 	(label "BDBUS1"
 		(at 336.55 185.42 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20406,7 +20400,6 @@
 	)
 	(label "BDBUS2"
 		(at 378.46 76.2 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20417,7 +20410,6 @@
 	)
 	(label "+5V_{CAP}"
 		(at 186.69 184.15 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20428,7 +20420,6 @@
 	)
 	(label "USB_3V3"
 		(at 335.28 177.8 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20439,7 +20430,6 @@
 	)
 	(label "USBD_VBUS"
 		(at 38.1 58.42 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20450,7 +20440,6 @@
 	)
 	(label "EECLK"
 		(at 208.28 135.89 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20461,7 +20450,6 @@
 	)
 	(label "+5V_{CAP}"
 		(at 168.91 241.3 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20472,7 +20460,6 @@
 	)
 	(label "EN_FTDI"
 		(at 172.72 59.69 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20483,7 +20470,6 @@
 	)
 	(label "I2C_EN"
 		(at 313.69 163.83 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20494,7 +20480,6 @@
 	)
 	(label "USB_3V3"
 		(at 372.11 161.29 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20505,7 +20490,6 @@
 	)
 	(label "OUT_FTDI"
 		(at 222.25 54.61 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20516,7 +20500,6 @@
 	)
 	(label "USBA_CC2"
 		(at 119.38 259.08 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20527,7 +20510,6 @@
 	)
 	(label "UART.2.TX"
 		(at 382.27 95.25 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20538,7 +20520,6 @@
 	)
 	(label "SW_FTDI"
 		(at 200.66 54.61 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20549,7 +20530,6 @@
 	)
 	(label "UART.1.RX"
 		(at 377.19 237.49 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20560,7 +20540,6 @@
 	)
 	(label "BDBUS2"
 		(at 336.55 187.96 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20571,7 +20550,6 @@
 	)
 	(label "USBD.D_P"
 		(at 325.12 69.85 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20582,7 +20560,6 @@
 	)
 	(label "USB_1V2"
 		(at 271.78 146.05 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20593,7 +20570,6 @@
 	)
 	(label "UART.3.RX"
 		(at 382.27 114.3 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20604,7 +20580,6 @@
 	)
 	(label "USBD_CC2"
 		(at 325.12 81.28 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20615,7 +20590,6 @@
 	)
 	(label "BDBUS1"
 		(at 378.46 73.66 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20626,7 +20600,6 @@
 	)
 	(label "USBA_OUT_EN"
 		(at 152.4 201.93 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20637,7 +20610,6 @@
 	)
 	(label "USBD.D_P"
 		(at 59.69 72.39 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20648,7 +20620,6 @@
 	)
 	(label "USBD_SVBUS"
 		(at 91.44 137.16 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20659,7 +20630,6 @@
 	)
 	(label "EECLK"
 		(at 325.12 95.25 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20670,7 +20640,6 @@
 	)
 	(label "USBD.D_N"
 		(at 325.12 72.39 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20681,7 +20650,6 @@
 	)
 	(label "USBA.OTGID"
 		(at 182.88 260.35 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20692,7 +20660,6 @@
 	)
 	(label "DD_P"
 		(at 57.15 36.83 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20703,7 +20670,6 @@
 	)
 	(label "BDBUS0"
 		(at 336.55 182.88 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20714,7 +20680,6 @@
 	)
 	(label "AD_N"
 		(at 44.45 215.9 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20725,7 +20690,6 @@
 	)
 	(label "USBA_CC1"
 		(at 48.26 201.93 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20736,7 +20700,6 @@
 	)
 	(label "USBD_CC1"
 		(at 325.12 78.74 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20747,7 +20710,6 @@
 	)
 	(label "USB_3V3"
 		(at 328.93 171.45 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20758,7 +20720,6 @@
 	)
 	(label "UART.2.RX"
 		(at 382.27 92.71 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20769,7 +20730,6 @@
 	)
 	(label "USBA.D_P"
 		(at 59.69 210.82 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20780,7 +20740,6 @@
 	)
 	(label "USBD{USB}"
 		(at 72.39 91.44 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20791,7 +20750,6 @@
 	)
 	(label "USBA_CC1"
 		(at 119.38 256.54 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20802,7 +20760,6 @@
 	)
 	(label "USBA_CC2"
 		(at 48.26 204.47 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20813,7 +20770,6 @@
 	)
 	(label "USB_3V3"
 		(at 325.12 223.52 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20824,7 +20780,6 @@
 	)
 	(label "+5V_{CAP}"
 		(at 121.92 241.3 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20835,7 +20790,6 @@
 	)
 	(label "USBD.D_N"
 		(at 59.69 77.47 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20846,7 +20800,6 @@
 	)
 	(label "AD_P"
 		(at 54.61 237.49 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20857,7 +20810,6 @@
 	)
 	(label "USB_3V3"
 		(at 138.43 133.35 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20868,7 +20820,6 @@
 	)
 	(label "DD_N"
 		(at 44.45 77.47 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20879,7 +20830,6 @@
 	)
 	(label "USB_3V3"
 		(at 325.12 52.07 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20890,7 +20840,6 @@
 	)
 	(label "BDBUS1"
 		(at 336.55 232.41 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20901,7 +20850,6 @@
 	)
 	(label "I_{2}C1.SDA"
 		(at 392.43 185.42 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20912,7 +20860,6 @@
 	)
 	(label "USBD_SVBUS"
 		(at 325.12 76.2 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20923,7 +20870,6 @@
 	)
 	(label "USBD_CC2"
 		(at 48.26 66.04 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20934,7 +20880,6 @@
 	)
 	(label "EECS"
 		(at 208.28 133.35 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20945,7 +20890,6 @@
 	)
 	(label "EECS"
 		(at 325.12 100.33 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20956,7 +20900,6 @@
 	)
 	(label "USBA_CC1"
 		(at 54.61 232.41 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20967,7 +20910,6 @@
 	)
 	(label "EEDATA"
 		(at 208.28 138.43 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20978,7 +20920,6 @@
 	)
 	(label "DD_P"
 		(at 44.45 72.39 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20989,7 +20930,6 @@
 	)
 	(label "VREGIN"
 		(at 325.12 49.53 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21000,7 +20940,6 @@
 	)
 	(label "USBD_IN_EN"
 		(at 140.97 74.93 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21011,7 +20950,6 @@
 	)
 	(label "USBD_CC1"
 		(at 57.15 31.75 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21022,7 +20960,6 @@
 	)
 	(label "VCC_USB"
 		(at 325.12 54.61 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21033,7 +20970,6 @@
 	)
 	(label "FB_FTDI"
 		(at 210.82 64.77 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21044,7 +20980,6 @@
 	)
 	(label "DD_N"
 		(at 57.15 39.37 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21055,7 +20990,6 @@
 	)
 	(label "USB_3V3"
 		(at 335.28 217.17 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21066,7 +21000,6 @@
 	)
 	(label "UART.3.TX"
 		(at 382.27 116.84 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21077,7 +21010,6 @@
 	)
 	(label "USB_3V3"
 		(at 208.28 123.19 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21088,7 +21020,6 @@
 	)
 	(label "USB_3V3"
 		(at 317.5 102.87 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21099,7 +21030,6 @@
 	)
 	(label "BDBUS0"
 		(at 336.55 237.49 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21110,7 +21040,6 @@
 	)
 	(label "AD_P"
 		(at 44.45 210.82 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21121,7 +21050,6 @@
 	)
 	(label "USBD_IN_EN"
 		(at 392.43 143.51 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21132,7 +21060,6 @@
 	)
 	(label "EEDATA"
 		(at 325.12 97.79 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21143,7 +21070,6 @@
 	)
 	(label "UART.0.RX"
 		(at 382.27 49.53 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21154,7 +21080,6 @@
 	)
 	(label "USB_3V3"
 		(at 372.11 198.12 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21165,7 +21090,6 @@
 	)
 	(label "USBD_VBUS"
 		(at 71.12 127 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21176,7 +21100,6 @@
 	)
 	(label "VCC_PD"
 		(at 325.12 57.15 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21187,7 +21110,6 @@
 	)
 	(label "USBD_CC2"
 		(at 57.15 34.29 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21198,7 +21120,6 @@
 	)
 	(label "UART.1.TX"
 		(at 377.19 232.41 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21209,7 +21130,6 @@
 	)
 	(label "USBA.D_N"
 		(at 59.69 215.9 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21220,7 +21140,6 @@
 	)
 	(label "USBA_CC2"
 		(at 54.61 234.95 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21231,7 +21150,6 @@
 	)
 	(label "BDBUS0"
 		(at 378.46 71.12 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21242,7 +21160,6 @@
 	)
 	(label "USBD{USB}"
 		(at 322.58 91.44 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21254,7 +21171,6 @@
 	(hierarchical_label "UART.0{UART}"
 		(shape bidirectional)
 		(at 386.08 44.45 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21266,7 +21182,6 @@
 	(hierarchical_label "UART.3{UART}"
 		(shape bidirectional)
 		(at 386.08 109.22 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21278,7 +21193,6 @@
 	(hierarchical_label "UART.1{UART}"
 		(shape bidirectional)
 		(at 381 227.33 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21290,7 +21204,6 @@
 	(hierarchical_label "V_{BUS}"
 		(shape output)
 		(at 134.62 58.42 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21304,7 +21217,6 @@
 	(hierarchical_label "USBA_VBUS"
 		(shape output)
 		(at 52.07 194.31 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21316,7 +21228,6 @@
 	(hierarchical_label "USBA{USB}"
 		(shape bidirectional)
 		(at 80.01 224.79 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21328,7 +21239,6 @@
 	(hierarchical_label "UART.2{UART}"
 		(shape bidirectional)
 		(at 386.08 87.63 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21340,7 +21250,6 @@
 	(hierarchical_label "I_{2}C1{I_{2}C}"
 		(shape bidirectional)
 		(at 394.97 179.07 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21352,7 +21261,6 @@
 	(hierarchical_label "USBA{USB}"
 		(shape bidirectional)
 		(at 198.12 257.81 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

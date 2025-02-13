@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "CM4 Baseboard")
-		(date "2024-09-13")
-		(rev "1.0.5")
+		(date "2025-02-13")
+		(rev "1.0.6")
 		(company "Antmicro Ltd")
 		(comment 1 "www.antmicro.com")
 	)
@@ -19688,7 +19688,6 @@
 	)
 	(label "HDMI.SCL"
 		(at 157.48 158.75 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19699,7 +19698,6 @@
 	)
 	(label "Pf_5V.HPD"
 		(at 196.85 87.63 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19710,7 +19708,6 @@
 	)
 	(label "GPIO.26"
 		(at 377.19 88.9 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19721,7 +19718,6 @@
 	)
 	(label "NVMe.RX3_N"
 		(at 138.43 115.57 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19732,7 +19728,6 @@
 	)
 	(label "GPIO.AIN1"
 		(at 44.45 151.13 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19743,7 +19738,6 @@
 	)
 	(label "WL_nDis"
 		(at 81.915 146.05 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19754,7 +19748,6 @@
 	)
 	(label "Pf_5V.SCL"
 		(at 196.85 92.71 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19765,7 +19758,6 @@
 	)
 	(label "I_{2}C1.SCL"
 		(at 269.24 43.18 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19776,7 +19768,6 @@
 	)
 	(label "GPIO.18"
 		(at 377.19 68.58 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19787,7 +19778,6 @@
 	)
 	(label "CamCtrl.VSYNC1"
 		(at 313.69 66.04 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19798,7 +19788,6 @@
 	)
 	(label "CSI0.D0_P"
 		(at 154.94 69.85 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19809,7 +19798,6 @@
 	)
 	(label "NVMe.RX3_P"
 		(at 138.43 113.03 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19820,7 +19808,6 @@
 	)
 	(label "CSI1.D2_N"
 		(at 196.85 74.93 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19831,7 +19818,6 @@
 	)
 	(label "GPIO.19"
 		(at 44.45 64.77 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19842,7 +19828,6 @@
 	)
 	(label "SDIO.D1"
 		(at 91.44 118.11 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19853,7 +19838,6 @@
 	)
 	(label "GPIO.19"
 		(at 377.19 71.12 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19864,7 +19848,6 @@
 	)
 	(label "NVMe.TX3_N"
 		(at 217.17 113.03 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19875,7 +19858,6 @@
 	)
 	(label "T2_P"
 		(at 163.83 105.41 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19886,7 +19868,6 @@
 	)
 	(label "CSI1.D0_N"
 		(at 196.85 52.07 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19897,7 +19878,6 @@
 	)
 	(label "ETHERNET.D0_N"
 		(at 44.45 44.45 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19908,7 +19888,6 @@
 	)
 	(label "GPIO.12/RXD5"
 		(at 377.19 53.34 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19919,7 +19898,6 @@
 	)
 	(label "GPIO.23"
 		(at 377.19 81.28 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19930,7 +19908,6 @@
 	)
 	(label "GPIO.0{slash}SDA0"
 		(at 44.45 77.47 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19941,7 +19918,6 @@
 	)
 	(label "CamCtrl.VSYNC0"
 		(at 101.6 168.91 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19952,7 +19928,6 @@
 	)
 	(label "DSICtrl.DIM"
 		(at 195.58 241.3 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19963,7 +19938,6 @@
 	)
 	(label "R2_P"
 		(at 186.69 107.95 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19974,7 +19948,6 @@
 	)
 	(label "CSI1.D1_P"
 		(at 196.85 62.23 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19985,7 +19958,6 @@
 	)
 	(label "USB.OTGID"
 		(at 95.25 266.7 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19996,7 +19968,6 @@
 	)
 	(label "USB.D_P"
 		(at 196.85 39.37 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20007,7 +19978,6 @@
 	)
 	(label "ETHERNET.D2_N"
 		(at 95.25 44.45 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20018,7 +19988,6 @@
 	)
 	(label "GPIO.24"
 		(at 377.19 83.82 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20029,7 +19998,6 @@
 	)
 	(label "GPIO.22"
 		(at 44.45 90.17 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20040,7 +20008,6 @@
 	)
 	(label "NVMe.RX0_N"
 		(at 138.43 54.61 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20051,7 +20018,6 @@
 	)
 	(label "HDMI.CLK_P"
 		(at 138.43 143.51 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20062,7 +20028,6 @@
 	)
 	(label "I_{2}C1.SDA"
 		(at 41.91 135.89 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20073,7 +20038,6 @@
 	)
 	(label "ETHERNET.D1_N"
 		(at 44.45 39.37 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20084,7 +20048,6 @@
 	)
 	(label "DSI.D2_N"
 		(at 195.58 151.13 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20095,7 +20058,6 @@
 	)
 	(label "SYNC_IN"
 		(at 44.45 52.07 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20106,7 +20068,6 @@
 	)
 	(label "GPIO.13{slash}TXD5"
 		(at 44.45 67.31 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20117,7 +20078,6 @@
 	)
 	(label "RUN_PG"
 		(at 52.07 148.59 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20128,7 +20088,6 @@
 	)
 	(label "HDMI.CEC"
 		(at 196.85 97.79 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20139,7 +20098,6 @@
 	)
 	(label "UART.2.RX"
 		(at 280.67 162.56 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20150,7 +20108,6 @@
 	)
 	(label "GPIO.4/TXD3"
 		(at 236.22 157.48 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20161,7 +20118,6 @@
 	)
 	(label "T3_N"
 		(at 186.69 113.03 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20172,7 +20128,6 @@
 	)
 	(label "CSI1.CLK_P"
 		(at 196.85 69.85 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20183,7 +20138,6 @@
 	)
 	(label "GPIO.20"
 		(at 91.44 67.31 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20194,7 +20148,6 @@
 	)
 	(label "RUN_PG"
 		(at 148.59 246.38 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20205,7 +20158,6 @@
 	)
 	(label "CamCtrl.VSYNC0"
 		(at 313.69 63.5 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20216,7 +20168,6 @@
 	)
 	(label "NVMe.~{CLK_REQ}"
 		(at 138.43 34.29 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20227,7 +20178,6 @@
 	)
 	(label "ETHERNET.D0_P"
 		(at 44.45 46.99 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20238,7 +20188,6 @@
 	)
 	(label "DSI.D0_N"
 		(at 195.58 128.27 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20249,7 +20198,6 @@
 	)
 	(label "USB.D_N"
 		(at 196.85 36.83 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20260,7 +20208,6 @@
 	)
 	(label "NVMe.CLK_P"
 		(at 138.43 44.45 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20271,7 +20218,6 @@
 	)
 	(label "GPIO.8/TXD4"
 		(at 236.22 167.64 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20282,7 +20228,6 @@
 	)
 	(label "UART.3.RX"
 		(at 280.67 152.4 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20293,7 +20238,6 @@
 	)
 	(label "HDMI.CLK_N"
 		(at 138.43 146.05 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20304,7 +20248,6 @@
 	)
 	(label "HDMI.SDA"
 		(at 195.58 158.75 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20315,7 +20258,6 @@
 	)
 	(label "GPIO.1{slash}SCL0"
 		(at 204.47 281.94 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20326,7 +20268,6 @@
 	)
 	(label "GPIO.21"
 		(at 91.44 64.77 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20337,7 +20278,6 @@
 	)
 	(label "GPIO.20"
 		(at 377.19 73.66 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20348,7 +20288,6 @@
 	)
 	(label "DSICtrl.GPIO"
 		(at 313.69 58.42 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20359,7 +20298,6 @@
 	)
 	(label "HDMI.D0_P"
 		(at 138.43 135.89 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20370,7 +20308,6 @@
 	)
 	(label "R1_P"
 		(at 163.83 97.79 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20381,7 +20318,6 @@
 	)
 	(label "UART.2.TX"
 		(at 280.67 167.64 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20392,7 +20328,6 @@
 	)
 	(label "NVMe.RX0_P"
 		(at 138.43 52.07 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20403,7 +20338,6 @@
 	)
 	(label "GPIO.25"
 		(at 91.44 85.09 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20414,7 +20348,6 @@
 	)
 	(label "GPIO.8{slash}TXD4"
 		(at 91.44 82.55 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20425,7 +20358,6 @@
 	)
 	(label "R1_N"
 		(at 163.83 100.33 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20436,7 +20368,6 @@
 	)
 	(label "PolarfireID"
 		(at 30.48 251.46 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20447,7 +20378,6 @@
 	)
 	(label "HDMI.HPD"
 		(at 147.32 156.21 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20458,7 +20388,6 @@
 	)
 	(label "I_{2}C1.SCL"
 		(at 41.91 133.35 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20469,7 +20398,6 @@
 	)
 	(label "CSI1.D0_P"
 		(at 196.85 54.61 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20480,7 +20408,6 @@
 	)
 	(label "R3_P"
 		(at 163.83 113.03 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20491,7 +20418,6 @@
 	)
 	(label "ExpanderINT"
 		(at 280.67 271.78 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20502,7 +20428,6 @@
 	)
 	(label "CSI1.D2_P"
 		(at 196.85 77.47 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20513,7 +20438,6 @@
 	)
 	(label "GPIO.7"
 		(at 377.19 40.64 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20524,7 +20448,6 @@
 	)
 	(label "PolarfireID"
 		(at 344.17 237.49 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20535,7 +20458,6 @@
 	)
 	(label "I_{2}C_CSI0.SCL"
 		(at 212.09 255.27 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20546,7 +20468,6 @@
 	)
 	(label "SDIO.CD"
 		(at 44.45 128.27 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20557,7 +20478,6 @@
 	)
 	(label "UART.3.TX"
 		(at 280.67 157.48 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20568,7 +20488,6 @@
 	)
 	(label "GPIO.8/TXD4"
 		(at 377.19 43.18 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20579,7 +20498,6 @@
 	)
 	(label "DSICtrl.IRQ1"
 		(at 313.69 48.26 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20590,7 +20508,6 @@
 	)
 	(label "Pf_5V.CEC"
 		(at 55.88 232.41 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20601,7 +20518,6 @@
 	)
 	(label "NFC.WKUP_REQ"
 		(at 313.69 43.18 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20612,7 +20528,6 @@
 	)
 	(label "GPIO.15/TXD0"
 		(at 91.44 102.87 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20623,7 +20538,6 @@
 	)
 	(label "SDIO.D2"
 		(at 91.44 120.65 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20634,7 +20548,6 @@
 	)
 	(label "NVMe.TX1_N"
 		(at 138.43 92.71 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20645,7 +20558,6 @@
 	)
 	(label "CamCtrl.VSYNC1"
 		(at 101.6 171.45 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20656,7 +20568,6 @@
 	)
 	(label "GPIO.6"
 		(at 44.45 69.85 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20667,7 +20578,6 @@
 	)
 	(label "GPIO.22"
 		(at 377.19 78.74 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20678,7 +20588,6 @@
 	)
 	(label "NVMe.TX0_N"
 		(at 138.43 62.23 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20689,7 +20598,6 @@
 	)
 	(label "ETHERNET.LED_ACT"
 		(at 95.25 52.07 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20700,7 +20608,6 @@
 	)
 	(label "GPIO.7"
 		(at 91.44 80.01 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20711,7 +20618,6 @@
 	)
 	(label "CM4_3V3"
 		(at 95.25 125.73 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20722,7 +20628,6 @@
 	)
 	(label "~{EEPROM_WP}"
 		(at 44.45 57.15 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20733,7 +20638,6 @@
 	)
 	(label "Pf_5V.SDA"
 		(at 196.85 90.17 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20744,7 +20648,6 @@
 	)
 	(label "GPIO.14/RXD0"
 		(at 234.95 217.17 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20755,7 +20658,6 @@
 	)
 	(label "DSI.D1_P"
 		(at 195.58 138.43 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20766,7 +20668,6 @@
 	)
 	(label "GPIO.27"
 		(at 44.45 92.71 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20777,7 +20678,6 @@
 	)
 	(label "DSI.CLK_N"
 		(at 195.58 143.51 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20788,7 +20688,6 @@
 	)
 	(label "USB.OTGID"
 		(at 196.85 34.29 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20799,7 +20698,6 @@
 	)
 	(label "I_{2}C1.SDA"
 		(at 269.24 40.64 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20810,7 +20708,6 @@
 	)
 	(label "SDIO.D0"
 		(at 91.44 113.03 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20821,7 +20718,6 @@
 	)
 	(label "CM4_3V3"
 		(at 33.02 140.97 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20832,7 +20728,6 @@
 	)
 	(label "SYNC_OUT"
 		(at 44.45 54.61 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20843,7 +20738,6 @@
 	)
 	(label "NVMe.TX3_P"
 		(at 217.17 115.57 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20854,7 +20748,6 @@
 	)
 	(label "GPIO.5/RXD3"
 		(at 377.19 35.56 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20865,7 +20758,6 @@
 	)
 	(label "GPIO.10"
 		(at 44.45 87.63 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20876,7 +20768,6 @@
 	)
 	(label "GPIO.9{slash}RXD4"
 		(at 44.45 82.55 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20887,7 +20778,6 @@
 	)
 	(label "SDIO.D3"
 		(at 91.44 110.49 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20898,7 +20788,6 @@
 	)
 	(label "DSI0_C_P"
 		(at 195.58 123.19 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20909,7 +20798,6 @@
 	)
 	(label "NFC.IRQ"
 		(at 313.69 38.1 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20920,7 +20808,6 @@
 	)
 	(label "T3_P"
 		(at 186.69 115.57 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20931,7 +20818,6 @@
 	)
 	(label "GPIO.17"
 		(at 379.73 218.44 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20942,7 +20828,6 @@
 	)
 	(label "GPIO.AIN0"
 		(at 377.19 96.52 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20953,7 +20838,6 @@
 	)
 	(label "GPIO.0{slash}SDA0"
 		(at 204.47 279.4 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20964,7 +20848,6 @@
 	)
 	(label "CSI1.D3_P"
 		(at 196.85 85.09 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20975,7 +20858,6 @@
 	)
 	(label "GPIO.3"
 		(at 44.45 102.87 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20986,7 +20868,6 @@
 	)
 	(label "ETHERNET.D2_P"
 		(at 95.25 46.99 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20997,7 +20878,6 @@
 	)
 	(label "HDMI.SDA"
 		(at 147.32 153.67 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21008,7 +20888,6 @@
 	)
 	(label "GPIO.18"
 		(at 220.98 241.3 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21019,7 +20898,6 @@
 	)
 	(label "R3_N"
 		(at 163.83 115.57 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21030,7 +20908,6 @@
 	)
 	(label "NVMe.TX2_N"
 		(at 138.43 107.95 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21041,7 +20918,6 @@
 	)
 	(label "GPIO.AIN0"
 		(at 44.45 153.67 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21052,7 +20928,6 @@
 	)
 	(label "DSICtrl.EN"
 		(at 313.69 50.8 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21063,7 +20938,6 @@
 	)
 	(label "T2_N"
 		(at 163.83 107.95 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21074,7 +20948,6 @@
 	)
 	(label "GPIO.26"
 		(at 44.45 62.23 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21085,7 +20958,6 @@
 	)
 	(label "ETHERNET.D3_P"
 		(at 95.25 36.83 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21096,7 +20968,6 @@
 	)
 	(label "Pf_5V.SCL"
 		(at 55.88 220.98 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21107,7 +20978,6 @@
 	)
 	(label "nEXTRST"
 		(at 44.45 158.75 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21118,7 +20988,6 @@
 	)
 	(label "ETHERNET.LED_LINK"
 		(at 95.25 54.61 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21129,7 +20998,6 @@
 	)
 	(label "~{RPi_RST}"
 		(at 148.59 220.98 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21140,7 +21008,6 @@
 	)
 	(label "GPIO.2"
 		(at 377.19 27.94 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21151,7 +21018,6 @@
 	)
 	(label "GPIO.13/TXD5"
 		(at 377.19 55.88 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21162,7 +21028,6 @@
 	)
 	(label "CSI1.CLK_N"
 		(at 196.85 67.31 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21173,7 +21038,6 @@
 	)
 	(label "~{RPi_RST}"
 		(at 89.535 158.75 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21184,7 +21048,6 @@
 	)
 	(label "NVMe.RX1_P"
 		(at 138.43 97.79 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21195,7 +21058,6 @@
 	)
 	(label "HDMI.D1_P"
 		(at 138.43 128.27 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21206,7 +21068,6 @@
 	)
 	(label "Pf_5V.HPD"
 		(at 55.88 198.12 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21217,7 +21078,6 @@
 	)
 	(label "DSI.D1_N"
 		(at 195.58 135.89 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21228,7 +21088,6 @@
 	)
 	(label "ETHERNET.D3_N"
 		(at 95.25 39.37 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21239,7 +21098,6 @@
 	)
 	(label "~{PWR_LED}"
 		(at 201.93 195.58 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21250,7 +21108,6 @@
 	)
 	(label "DSICtrl.~{IRQ2}"
 		(at 313.69 45.72 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21261,7 +21118,6 @@
 	)
 	(label "DSI.D2_P"
 		(at 195.58 153.67 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21272,7 +21128,6 @@
 	)
 	(label "GPIO.13/TXD5"
 		(at 234.95 232.41 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21283,7 +21138,6 @@
 	)
 	(label "Pf_5V.SDA"
 		(at 55.88 209.55 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21294,7 +21148,6 @@
 	)
 	(label "GPIO.4/TXD3"
 		(at 377.19 33.02 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21305,7 +21158,6 @@
 	)
 	(label "GPIO.10"
 		(at 377.19 48.26 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21316,7 +21168,6 @@
 	)
 	(label "CSI1.D3_N"
 		(at 196.85 82.55 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21327,7 +21178,6 @@
 	)
 	(label "GPIO.21"
 		(at 377.19 76.2 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21338,7 +21188,6 @@
 	)
 	(label "GPIO.14/RXD0"
 		(at 377.19 58.42 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21349,7 +21198,6 @@
 	)
 	(label "GPIO.17"
 		(at 377.19 66.04 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21360,7 +21208,6 @@
 	)
 	(label "DSI.D0_P"
 		(at 195.58 130.81 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21371,7 +21218,6 @@
 	)
 	(label "DSI.D3_P"
 		(at 157.48 153.67 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21382,7 +21228,6 @@
 	)
 	(label "NVMe.TX2_P"
 		(at 138.43 105.41 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21393,7 +21238,6 @@
 	)
 	(label "NVMe.~{RST}"
 		(at 217.17 44.45 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21404,7 +21248,6 @@
 	)
 	(label "NVMe.RX2_N"
 		(at 217.17 105.41 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21415,7 +21258,6 @@
 	)
 	(label "CSI0.D1_P"
 		(at 154.94 77.47 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21426,7 +21268,6 @@
 	)
 	(label "T1_P"
 		(at 163.83 90.17 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21437,7 +21278,6 @@
 	)
 	(label "CSI0.CLK_P"
 		(at 154.94 85.09 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21448,7 +21288,6 @@
 	)
 	(label "HDMI.HPD"
 		(at 196.85 100.33 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21459,7 +21298,6 @@
 	)
 	(label "NVMe.CLK_N"
 		(at 138.43 46.99 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21470,7 +21308,6 @@
 	)
 	(label "CamCtrl.EN"
 		(at 313.69 60.96 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21481,7 +21318,6 @@
 	)
 	(label "GPIO.12{slash}RXD5"
 		(at 91.44 72.39 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21492,7 +21328,6 @@
 	)
 	(label "~{RPi_RST}"
 		(at 148.59 190.5 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21503,7 +21338,6 @@
 	)
 	(label "UART.0.TX"
 		(at 280.67 222.25 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21514,7 +21348,6 @@
 	)
 	(label "GPIO.2"
 		(at 44.45 105.41 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21525,7 +21358,6 @@
 	)
 	(label "GPIO.15/TXD0"
 		(at 377.19 60.96 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21536,7 +21368,6 @@
 	)
 	(label "GPIO.1{slash}SCL0"
 		(at 184.15 255.27 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21547,7 +21378,6 @@
 	)
 	(label "DSI0_C_N"
 		(at 195.58 120.65 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21558,7 +21388,6 @@
 	)
 	(label "GPIO.16"
 		(at 377.19 63.5 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21569,7 +21398,6 @@
 	)
 	(label "GPIO.4{slash}TXD3"
 		(at 44.45 100.33 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21580,7 +21408,6 @@
 	)
 	(label "GPIO.5/RXD3"
 		(at 236.22 152.4 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21591,7 +21418,6 @@
 	)
 	(label "SDIO.CLK"
 		(at 91.44 105.41 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21602,7 +21428,6 @@
 	)
 	(label "GPIO.5{slash}RXD3"
 		(at 44.45 74.93 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21613,7 +21438,6 @@
 	)
 	(label "DSICtrl.~{RST}"
 		(at 313.69 53.34 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21624,7 +21448,6 @@
 	)
 	(label "GPIO.1{slash}SCL0"
 		(at 377.19 25.4 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21635,7 +21458,6 @@
 	)
 	(label "UART.0.RX"
 		(at 280.67 217.17 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21646,7 +21468,6 @@
 	)
 	(label "GPIO.18"
 		(at 91.44 95.25 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21657,7 +21478,6 @@
 	)
 	(label "GPIO.15/TXD0"
 		(at 234.95 222.25 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21668,7 +21488,6 @@
 	)
 	(label "Pf_5V.CEC"
 		(at 196.85 95.25 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21679,7 +21498,6 @@
 	)
 	(label "GPIO.6"
 		(at 377.19 38.1 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21690,7 +21508,6 @@
 	)
 	(label "HDMI.D2_N"
 		(at 138.43 123.19 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21701,7 +21518,6 @@
 	)
 	(label "HDMI.D1_N"
 		(at 138.43 130.81 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21712,7 +21528,6 @@
 	)
 	(label "GPIO.25"
 		(at 377.19 86.36 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21723,7 +21538,6 @@
 	)
 	(label "GPIO.AIN1"
 		(at 377.19 93.98 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21734,7 +21548,6 @@
 	)
 	(label "UART.1.TX"
 		(at 280.67 232.41 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21745,7 +21558,6 @@
 	)
 	(label "~{RPi_BOOT}"
 		(at 89.535 151.13 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21756,7 +21568,6 @@
 	)
 	(label "GPIO.27"
 		(at 377.19 91.44 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21767,7 +21578,6 @@
 	)
 	(label "Pf_5V{HDMI}"
 		(at 72.39 194.31 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21778,7 +21588,6 @@
 	)
 	(label "NFC.DWL_REQ"
 		(at 313.69 40.64 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21789,7 +21598,6 @@
 	)
 	(label "Pf_5V{HDMI}"
 		(at 201.93 85.09 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21800,7 +21608,6 @@
 	)
 	(label "SDIO.CD"
 		(at 313.69 68.58 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21811,7 +21618,6 @@
 	)
 	(label "DSI.CLK_P"
 		(at 195.58 146.05 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21822,7 +21628,6 @@
 	)
 	(label "T1_N"
 		(at 163.83 92.71 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21833,7 +21638,6 @@
 	)
 	(label "SDIO.CMD"
 		(at 44.45 110.49 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21844,7 +21648,6 @@
 	)
 	(label "UART.1.RX"
 		(at 280.67 227.33 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21855,7 +21658,6 @@
 	)
 	(label "DSI.D3_N"
 		(at 157.48 151.13 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21866,7 +21668,6 @@
 	)
 	(label "GPIO.14/RXD0"
 		(at 91.44 97.79 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21877,7 +21678,6 @@
 	)
 	(label "HDMI.CEC"
 		(at 147.32 158.75 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21888,7 +21688,6 @@
 	)
 	(label "ETHERNET.D1_P"
 		(at 44.45 36.83 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21899,7 +21698,6 @@
 	)
 	(label "GPIO.9/RXD4"
 		(at 236.22 162.56 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21910,7 +21708,6 @@
 	)
 	(label "NFC.EN"
 		(at 313.69 35.56 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21921,7 +21718,6 @@
 	)
 	(label "CSI0.D0_N"
 		(at 154.94 67.31 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21932,7 +21728,6 @@
 	)
 	(label "ExpanderINT"
 		(at 264.16 50.8 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21943,7 +21738,6 @@
 	)
 	(label "HDMI.SCL"
 		(at 147.32 151.13 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21954,7 +21748,6 @@
 	)
 	(label "I_{2}C_CSI0.SDA"
 		(at 212.09 252.73 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21965,7 +21758,6 @@
 	)
 	(label "~{RPi_BOOT}"
 		(at 139.7 257.81 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21976,7 +21768,6 @@
 	)
 	(label "NVMe.RX2_P"
 		(at 217.17 107.95 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21987,7 +21778,6 @@
 	)
 	(label "R2_N"
 		(at 186.69 105.41 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21998,7 +21788,6 @@
 	)
 	(label "GPIO.11"
 		(at 44.45 80.01 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22009,7 +21798,6 @@
 	)
 	(label "CAM_GPIO"
 		(at 89.535 156.21 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22020,7 +21808,6 @@
 	)
 	(label "GPIO.3"
 		(at 377.19 30.48 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22031,7 +21818,6 @@
 	)
 	(label "GPIO.1{slash}SCL0"
 		(at 91.44 77.47 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22042,7 +21828,6 @@
 	)
 	(label "GPIO.12/RXD5"
 		(at 234.95 227.33 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22053,7 +21838,6 @@
 	)
 	(label "BT_nDis"
 		(at 81.915 148.59 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22064,7 +21848,6 @@
 	)
 	(label "HDMI.D2_P"
 		(at 138.43 120.65 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22075,7 +21858,6 @@
 	)
 	(label "~{PWR_LED}"
 		(at 90.17 153.67 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22086,7 +21868,6 @@
 	)
 	(label "GPIO.23"
 		(at 91.44 92.71 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22097,7 +21878,6 @@
 	)
 	(label "GPIO.11"
 		(at 377.19 50.8 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22108,7 +21888,6 @@
 	)
 	(label "GPIO.24"
 		(at 91.44 90.17 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22119,7 +21898,6 @@
 	)
 	(label "GPIO.17"
 		(at 44.45 95.25 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22130,7 +21908,6 @@
 	)
 	(label "HDMI.D0_N"
 		(at 138.43 138.43 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22141,7 +21918,6 @@
 	)
 	(label "CSI0.CLK_N"
 		(at 154.94 82.55 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22152,7 +21928,6 @@
 	)
 	(label "GPIO.0{slash}SDA0"
 		(at 184.15 252.73 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22163,7 +21938,6 @@
 	)
 	(label "CSI0.D1_N"
 		(at 154.94 74.93 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22174,7 +21948,6 @@
 	)
 	(label "NVMe.TX1_P"
 		(at 138.43 90.17 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22185,7 +21958,6 @@
 	)
 	(label "VDAC_COMP"
 		(at 196.85 46.99 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22196,7 +21968,6 @@
 	)
 	(label "GPIO.0{slash}SDA0"
 		(at 377.19 22.86 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22207,7 +21978,6 @@
 	)
 	(label "NVMe.TX0_P"
 		(at 138.43 59.69 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22218,7 +21988,6 @@
 	)
 	(label "GPIO.23"
 		(at 248.92 262.89 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22229,7 +21998,6 @@
 	)
 	(label "GPIO.9/RXD4"
 		(at 377.19 45.72 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22240,7 +22008,6 @@
 	)
 	(label "PolarfireID"
 		(at 91.44 87.63 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22251,7 +22018,6 @@
 	)
 	(label "GPIO.16"
 		(at 91.44 69.85 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22262,7 +22028,6 @@
 	)
 	(label "CSI1.D1_N"
 		(at 196.85 59.69 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22273,7 +22038,6 @@
 	)
 	(label "NVMe.RX1_N"
 		(at 138.43 100.33 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22483,7 +22247,6 @@
 	(hierarchical_label "SDIO{SDIO}"
 		(shape bidirectional)
 		(at 36.83 107.95 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22495,7 +22258,6 @@
 	(hierarchical_label "USB{USB}"
 		(shape bidirectional)
 		(at 201.93 30.48 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22507,7 +22269,6 @@
 	(hierarchical_label "CSI0{CSI}"
 		(shape bidirectional)
 		(at 151.13 64.77 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22519,7 +22280,6 @@
 	(hierarchical_label "CamCtrl{CamCtrl}"
 		(shape output)
 		(at 332.74 58.42 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22531,7 +22291,6 @@
 	(hierarchical_label "DSICtrl{DSICtrl}"
 		(shape bidirectional)
 		(at 190.5 238.76 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22543,7 +22302,6 @@
 	(hierarchical_label "NVMe_EN"
 		(shape output)
 		(at 312.42 71.12 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22555,7 +22313,6 @@
 	(hierarchical_label "CamCtrl{CamCtrl}"
 		(shape output)
 		(at 105.41 165.1 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22567,7 +22324,6 @@
 	(hierarchical_label "~{POE EN}"
 		(shape output)
 		(at 312.42 76.2 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22579,7 +22335,6 @@
 	(hierarchical_label "CSI1{CSI}"
 		(shape bidirectional)
 		(at 201.93 49.53 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22591,7 +22346,6 @@
 	(hierarchical_label "I_{2}C_CSI0{I_{2}C}"
 		(shape bidirectional)
 		(at 214.63 250.19 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22603,7 +22357,6 @@
 	(hierarchical_label "UART.1{UART}"
 		(shape bidirectional)
 		(at 284.48 224.79 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22615,7 +22368,6 @@
 	(hierarchical_label "SDIO{SDIO}"
 		(shape bidirectional)
 		(at 332.74 66.04 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22627,7 +22379,6 @@
 	(hierarchical_label "I_{2}C1{I_{2}C}"
 		(shape bidirectional)
 		(at 36.83 130.81 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22639,7 +22390,6 @@
 	(hierarchical_label "SDIO{SDIO}"
 		(shape bidirectional)
 		(at 96.52 102.87 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22651,7 +22401,6 @@
 	(hierarchical_label "DSICtrl{DSICtrl}"
 		(shape bidirectional)
 		(at 332.74 43.18 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22663,7 +22412,6 @@
 	(hierarchical_label "NVMe{PCIe}"
 		(shape bidirectional)
 		(at 134.62 24.13 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22675,7 +22423,6 @@
 	(hierarchical_label "ETHERNET{Ethernet}"
 		(shape bidirectional)
 		(at 38.1 24.13 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22687,7 +22434,6 @@
 	(hierarchical_label "NFC{NFC}"
 		(shape bidirectional)
 		(at 332.74 33.02 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22699,7 +22445,6 @@
 	(hierarchical_label "DSI{DSI}"
 		(shape output)
 		(at 201.93 124.46 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22711,7 +22456,6 @@
 	(hierarchical_label "UART.0{UART}"
 		(shape bidirectional)
 		(at 284.48 214.63 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22723,7 +22467,6 @@
 	(hierarchical_label "UART.3{UART}"
 		(shape bidirectional)
 		(at 284.48 149.86 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22735,7 +22478,6 @@
 	(hierarchical_label "USBA_VBUS"
 		(shape input)
 		(at 349.25 218.44 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22747,7 +22489,6 @@
 	(hierarchical_label "GPIO{GPIO}"
 		(shape bidirectional)
 		(at 394.97 20.32 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22759,7 +22500,6 @@
 	(hierarchical_label "I_{2}C1{I_{2}C}"
 		(shape bidirectional)
 		(at 266.7 36.83 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22771,7 +22511,6 @@
 	(hierarchical_label "UART.2{UART}"
 		(shape bidirectional)
 		(at 284.48 160.02 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22783,7 +22522,6 @@
 	(hierarchical_label "HDMI{HDMI}"
 		(shape bidirectional)
 		(at 133.35 118.11 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

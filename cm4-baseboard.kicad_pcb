@@ -10,7 +10,7 @@
 	(title_block
 		(title "CM4 Baseboard")
 		(date "2024-09-13")
-		(rev "1.0.5")
+		(rev "1.0.6")
 		(company "Antmicro Ltd")
 		(comment 1 "www.antmicro.com")
 	)
@@ -1365781,7 +1365781,7 @@
 			)
 		)
 	)
-	(gr_text "Rev. ${REVISION} 09/2024"
+	(gr_text "Rev. ${REVISION} 02/2025"
 		(at 132.543962 174.085 90)
 		(layer "F.Cu")
 		(uuid "266f568b-ae94-4e93-8959-23db25ee9e93")
@@ -1366211,7 +1366211,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "Rev. ${REVISION} 09/2024"
+	(gr_text "Rev. ${REVISION} 02/2025"
 		(at 132.543962 174.085 90)
 		(layer "F.Mask")
 		(uuid "a38fe320-e064-4828-be2a-145d576124df")
