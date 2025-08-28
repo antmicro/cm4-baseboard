@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20231120)
+	(version 20250114)
 	(generator "eeschema")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(uuid "60b842dc-0853-4a25-99ac-5784ddf94d0d")
 	(paper "A3")
 	(title_block
@@ -162,11 +162,16 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "antmicropower:GND"
 			(power)
-			(pin_numbers hide)
-			(pin_names hide)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -276,6 +281,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 	)
 	(bus_alias "CSI"
@@ -3669,6 +3675,10 @@
 	(sheet
 		(at 199.39 101.6)
 		(size 44.45 59.69)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0)
@@ -3698,223 +3708,223 @@
 		)
 		(pin "ETHERNET{Ethernet}" bidirectional
 			(at 199.39 106.68 180)
+			(uuid "8ed7b6ad-f210-4c34-b48d-7ebc94ac4131")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "8ed7b6ad-f210-4c34-b48d-7ebc94ac4131")
 		)
 		(pin "HDMI{HDMI}" bidirectional
 			(at 243.84 102.87 0)
+			(uuid "aae53653-b582-45e1-8806-ff47d67cff2c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "aae53653-b582-45e1-8806-ff47d67cff2c")
 		)
 		(pin "DSI{DSI}" output
 			(at 243.84 105.41 0)
+			(uuid "a2f6363e-3464-4d6e-8127-3271db07acc6")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "a2f6363e-3464-4d6e-8127-3271db07acc6")
 		)
 		(pin "UART.1{UART}" bidirectional
 			(at 199.39 138.43 180)
+			(uuid "ba758c4d-e84b-453e-b093-54b2f90b9064")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "ba758c4d-e84b-453e-b093-54b2f90b9064")
 		)
 		(pin "UART.2{UART}" bidirectional
 			(at 199.39 140.97 180)
+			(uuid "45ff8e5a-b9f0-4cc7-943a-092358c7e8ca")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "45ff8e5a-b9f0-4cc7-943a-092358c7e8ca")
 		)
 		(pin "NVMe{PCIe}" bidirectional
 			(at 243.84 120.65 0)
+			(uuid "857404dd-6479-4edb-b9ae-25e6eb7e0a7c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "857404dd-6479-4edb-b9ae-25e6eb7e0a7c")
 		)
 		(pin "UART.3{UART}" bidirectional
 			(at 199.39 143.51 180)
+			(uuid "2add3101-b142-4dc7-8c24-947b9a3b1854")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "2add3101-b142-4dc7-8c24-947b9a3b1854")
 		)
 		(pin "SDIO{SDIO}" bidirectional
 			(at 243.84 123.19 0)
+			(uuid "8aa126ab-0658-45e7-bdd8-5e5e17207a48")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "8aa126ab-0658-45e7-bdd8-5e5e17207a48")
 		)
 		(pin "CSI0{CSI}" bidirectional
 			(at 243.84 146.05 0)
+			(uuid "27347c80-61ef-402a-83e9-8abcde3db497")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "27347c80-61ef-402a-83e9-8abcde3db497")
 		)
 		(pin "CSI1{CSI}" bidirectional
 			(at 243.84 148.59 0)
+			(uuid "50dd39be-b485-4dd8-9ef6-845be540f069")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "50dd39be-b485-4dd8-9ef6-845be540f069")
 		)
 		(pin "USB{USB}" bidirectional
 			(at 199.39 153.67 180)
+			(uuid "aee294be-c114-499b-903e-1dbd2e7d705d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "aee294be-c114-499b-903e-1dbd2e7d705d")
 		)
 		(pin "UART.0{UART}" bidirectional
 			(at 199.39 135.89 180)
+			(uuid "2c66ee94-0e87-42ee-a102-28333c8b895f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "2c66ee94-0e87-42ee-a102-28333c8b895f")
 		)
 		(pin "I_{2}C_CSI0{I_{2}C}" bidirectional
 			(at 243.84 151.13 0)
+			(uuid "e842d33e-7941-4f94-b447-23b732199b98")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "e842d33e-7941-4f94-b447-23b732199b98")
 		)
 		(pin "DSICtrl{DSICtrl}" bidirectional
 			(at 243.84 107.95 0)
+			(uuid "eb361ea1-e453-4ef9-a998-d7fa9baba3f8")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "eb361ea1-e453-4ef9-a998-d7fa9baba3f8")
 		)
 		(pin "NFC{NFC}" bidirectional
 			(at 243.84 137.16 0)
+			(uuid "f3e388e0-9fec-4da2-97bf-73982f198962")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "f3e388e0-9fec-4da2-97bf-73982f198962")
 		)
 		(pin "CamCtrl{CamCtrl}" output
 			(at 243.84 153.67 0)
+			(uuid "6987bc5e-79a5-4f5a-ae14-147267ef6bba")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "6987bc5e-79a5-4f5a-ae14-147267ef6bba")
 		)
 		(pin "NFC{NFC}" bidirectional
 			(at 243.84 137.16 0)
+			(uuid "dbb0de4d-9749-4917-836a-6936a6470fef")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "dbb0de4d-9749-4917-836a-6936a6470fef")
 		)
 		(pin "GPIO{GPIO}" bidirectional
 			(at 243.84 139.7 0)
+			(uuid "695ce58b-13a7-4b4a-be7d-552c2a99e2e2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "695ce58b-13a7-4b4a-be7d-552c2a99e2e2")
 		)
 		(pin "~{POE EN}" output
 			(at 199.39 109.22 180)
+			(uuid "a06bbb87-e894-4196-82c9-91875147cbc7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "a06bbb87-e894-4196-82c9-91875147cbc7")
 		)
 		(pin "NVMe_EN" output
 			(at 199.39 118.11 180)
+			(uuid "a5accc06-6dc5-4c51-b136-8514a224332c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "a5accc06-6dc5-4c51-b136-8514a224332c")
 		)
 		(pin "USBA_VBUS" input
 			(at 199.39 156.21 180)
+			(uuid "207cd9f2-da77-42a0-bcc4-856cc5acb5fd")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "207cd9f2-da77-42a0-bcc4-856cc5acb5fd")
 		)
 		(pin "I_{2}C1{I_{2}C}" bidirectional
 			(at 243.84 158.75 0)
+			(uuid "ce87f034-15f8-4bcc-875b-bfd00d8178cc")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "ce87f034-15f8-4bcc-875b-bfd00d8178cc")
 		)
 		(instances
 			(project "cm4-baseboard"
@@ -3927,6 +3937,10 @@
 	(sheet
 		(at 97.79 63.5)
 		(size 38.1 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0)
@@ -3956,33 +3970,33 @@
 		)
 		(pin "ETHERNET{Ethernet}" bidirectional
 			(at 135.89 72.39 0)
+			(uuid "d59c3f48-bd60-4187-8ff6-4fda18172e61")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "d59c3f48-bd60-4187-8ff6-4fda18172e61")
 		)
 		(pin "~{POE EN}" input
 			(at 135.89 74.93 0)
+			(uuid "810644ad-4592-4d00-a5d9-9cb79600021c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "810644ad-4592-4d00-a5d9-9cb79600021c")
 		)
 		(pin "POE_12V" output
 			(at 135.89 86.36 0)
+			(uuid "45c6cc1d-f813-45a2-a332-79ba6014b4e4")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "45c6cc1d-f813-45a2-a332-79ba6014b4e4")
 		)
 		(instances
 			(project "cm4-baseboard"
@@ -3995,6 +4009,10 @@
 	(sheet
 		(at 143.51 97.79)
 		(size 38.1 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0)
@@ -4024,33 +4042,33 @@
 		)
 		(pin "POE_12V" input
 			(at 143.51 100.33 180)
+			(uuid "196d03c2-047d-46de-a688-98334e1d2c4e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "196d03c2-047d-46de-a688-98334e1d2c4e")
 		)
 		(pin "NVMe_EN" input
 			(at 181.61 118.11 0)
+			(uuid "fd3b7035-ad69-493a-8ee2-ed7c9c3cb043")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "fd3b7035-ad69-493a-8ee2-ed7c9c3cb043")
 		)
 		(pin "V_{BUS}" input
 			(at 143.51 120.65 180)
+			(uuid "3269b386-f7cf-4313-9c14-d84ef03dcd72")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "3269b386-f7cf-4313-9c14-d84ef03dcd72")
 		)
 		(instances
 			(project "cm4-baseboard"
@@ -4063,6 +4081,10 @@
 	(sheet
 		(at 276.86 100.33)
 		(size 38.1 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0)
@@ -4092,23 +4114,23 @@
 		)
 		(pin "NVMe{PCIe}" bidirectional
 			(at 276.86 107.95 180)
+			(uuid "9a031c4c-6824-41dd-849b-623c39f04d63")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "9a031c4c-6824-41dd-849b-623c39f04d63")
 		)
 		(pin "SDIO{SDIO}" bidirectional
 			(at 276.86 110.49 180)
+			(uuid "b7251f70-1619-491a-94d2-8d8904231b2a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "b7251f70-1619-491a-94d2-8d8904231b2a")
 		)
 		(instances
 			(project "cm4-baseboard"
@@ -4121,6 +4143,10 @@
 	(sheet
 		(at 276.86 167.64)
 		(size 38.1 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
@@ -4150,53 +4176,53 @@
 		)
 		(pin "CSI1{CSI}" bidirectional
 			(at 276.86 177.8 180)
+			(uuid "1d272e62-3675-49fc-8501-cdfa4546b201")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "1d272e62-3675-49fc-8501-cdfa4546b201")
 		)
 		(pin "CSI0{CSI}" bidirectional
 			(at 276.86 175.26 180)
+			(uuid "bc6dcd96-5c8b-4342-bb28-1bf4634c9b97")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "bc6dcd96-5c8b-4342-bb28-1bf4634c9b97")
 		)
 		(pin "I_{2}C_CSI0{I_{2}C}" bidirectional
 			(at 276.86 180.34 180)
+			(uuid "267da877-2f7a-4552-99b9-430d6087f4ea")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "267da877-2f7a-4552-99b9-430d6087f4ea")
 		)
 		(pin "CamCtrl{CamCtrl}" input
 			(at 276.86 182.88 180)
+			(uuid "5a1ee7dd-debf-447c-9ea9-32d6c1cdca80")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "5a1ee7dd-debf-447c-9ea9-32d6c1cdca80")
 		)
 		(pin "I_{2}C1{I_{2}C}" bidirectional
 			(at 314.96 185.42 0)
+			(uuid "82566fc1-6e00-4d55-b190-52478bae6ee3")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "82566fc1-6e00-4d55-b190-52478bae6ee3")
 		)
 		(instances
 			(project "cm4-baseboard"
@@ -4209,6 +4235,10 @@
 	(sheet
 		(at 97.79 130.81)
 		(size 38.1 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
@@ -4238,83 +4268,83 @@
 		)
 		(pin "UART.1{UART}" bidirectional
 			(at 135.89 138.43 0)
+			(uuid "8bf86644-d584-47b6-84fb-7cc15893f8a2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "8bf86644-d584-47b6-84fb-7cc15893f8a2")
 		)
 		(pin "UART.0{UART}" bidirectional
 			(at 135.89 135.89 0)
+			(uuid "126b42b9-1f68-4f1a-804d-348bc21eea64")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "126b42b9-1f68-4f1a-804d-348bc21eea64")
 		)
 		(pin "UART.2{UART}" bidirectional
 			(at 135.89 140.97 0)
+			(uuid "86157552-36a3-48f0-b5e4-42f34070b2a2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "86157552-36a3-48f0-b5e4-42f34070b2a2")
 		)
 		(pin "UART.3{UART}" bidirectional
 			(at 135.89 143.51 0)
+			(uuid "c3bd4aa8-0273-4549-96af-4459b73527b7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "c3bd4aa8-0273-4549-96af-4459b73527b7")
 		)
 		(pin "V_{BUS}" output
 			(at 135.89 132.08 0)
+			(uuid "48c50cb7-9598-405d-af45-3807932ce646")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "48c50cb7-9598-405d-af45-3807932ce646")
 		)
 		(pin "USBA{USB}" bidirectional
 			(at 135.89 153.67 0)
+			(uuid "748167ce-f688-41a7-9c79-4e4b34ac4d0f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "748167ce-f688-41a7-9c79-4e4b34ac4d0f")
 		)
 		(pin "USBA_VBUS" output
 			(at 135.89 156.21 0)
+			(uuid "e60759e9-b493-4f09-9d8e-448054f77f3e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "e60759e9-b493-4f09-9d8e-448054f77f3e")
 		)
 		(pin "I_{2}C1{I_{2}C}" bidirectional
 			(at 135.89 160.02 0)
+			(uuid "64e8ff5c-c1e8-4876-8e41-8549d091134e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "64e8ff5c-c1e8-4876-8e41-8549d091134e")
 		)
 		(instances
 			(project "cm4-baseboard"
@@ -4327,6 +4357,10 @@
 	(sheet
 		(at 276.86 66.04)
 		(size 38.1 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
@@ -4356,43 +4390,43 @@
 		)
 		(pin "DSI{DSI}" input
 			(at 276.86 78.74 180)
+			(uuid "22950a99-565f-4bf1-8e4c-ac20da8ddcc0")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "22950a99-565f-4bf1-8e4c-ac20da8ddcc0")
 		)
 		(pin "HDMI{HDMI}" bidirectional
 			(at 276.86 76.2 180)
+			(uuid "4cf20a96-8bf5-404e-95c3-52e3e2c427ce")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "4cf20a96-8bf5-404e-95c3-52e3e2c427ce")
 		)
 		(pin "DSICtrl{DSICtrl}" bidirectional
 			(at 276.86 81.28 180)
+			(uuid "2bf9148b-6d59-4c60-88bf-b47d13b805b4")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "2bf9148b-6d59-4c60-88bf-b47d13b805b4")
 		)
 		(pin "I_{2}C1{I_{2}C}" bidirectional
 			(at 314.96 88.9 0)
+			(uuid "a4c2a2b1-5b47-43b5-a172-f7bb66704e4d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "a4c2a2b1-5b47-43b5-a172-f7bb66704e4d")
 		)
 		(instances
 			(project "cm4-baseboard"
@@ -4405,6 +4439,10 @@
 	(sheet
 		(at 276.86 134.62)
 		(size 38.1 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
@@ -4434,33 +4472,33 @@
 		)
 		(pin "NFC{NFC}" bidirectional
 			(at 276.86 147.32 180)
+			(uuid "1640d7de-81a8-4771-becb-a513cd0ccfaa")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "1640d7de-81a8-4771-becb-a513cd0ccfaa")
 		)
 		(pin "GPIO{GPIO}" bidirectional
 			(at 276.86 149.86 180)
+			(uuid "d3787cc7-bb5a-4469-8f1c-8f901778a059")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "d3787cc7-bb5a-4469-8f1c-8f901778a059")
 		)
 		(pin "I_{2}C1{I_{2}C}" bidirectional
 			(at 314.96 157.48 0)
+			(uuid "b0064c5b-01b5-403c-b898-b325eed22b1b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "b0064c5b-01b5-403c-b898-b325eed22b1b")
 		)
 		(instances
 			(project "cm4-baseboard"
@@ -4475,4 +4513,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )
