@@ -9,7 +9,7 @@
 	(paper "A4")
 	(title_block
 		(title "CM4 Baseboard")
-		(date "2025-10-03")
+		(date "2025-10-07")
 		(rev "1.0.7")
 		(company "Antmicro Ltd")
 		(comment 1 "www.antmicro.com")
