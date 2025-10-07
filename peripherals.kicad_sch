@@ -5976,7 +5976,7 @@
 		(at 248.92 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4e9e460a-9395-4e4f-b08d-42d8076427cd")
+		(uuid "4c3be08f-1916-4143-9541-7017463f93e2")
 	)
 	(junction
 		(at 360.68 107.95)
@@ -5985,16 +5985,16 @@
 		(uuid "4eb5c373-e73c-4371-b574-c136ea1a0329")
 	)
 	(junction
-		(at 248.92 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "50163c96-05de-4157-b96f-cf2f0378fd8a")
-	)
-	(junction
 		(at 41.91 179.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "507673bb-40c1-4864-af28-f2d7ef0027a0")
+	)
+	(junction
+		(at 248.92 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5bd34a3d-f128-4b81-b76e-edf63c337990")
 	)
 	(junction
 		(at 309.88 158.75)
@@ -7664,6 +7664,16 @@
 		)
 		(uuid "2c9b6bd4-509f-4c64-a2ab-c53669b60a41")
 	)
+	(wire
+		(pts
+			(xy 248.92 62.23) (xy 248.92 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cc65720-ad3a-4188-af63-aeecad7d4945")
+	)
 	(bus
 		(pts
 			(xy 76.2 212.09) (xy 76.2 214.63)
@@ -7826,7 +7836,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 81.28) (xy 248.92 81.28)
+			(xy 240.03 68.58) (xy 248.92 68.58)
 		)
 		(stroke
 			(width 0)
@@ -8066,7 +8076,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 69.85) (xy 240.03 72.39)
+			(xy 240.03 52.07) (xy 240.03 57.15)
 		)
 		(stroke
 			(width 0)
@@ -8216,7 +8226,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 81.28) (xy 240.03 77.47)
+			(xy 240.03 68.58) (xy 240.03 62.23)
 		)
 		(stroke
 			(width 0)
@@ -8446,7 +8456,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 55.88) (xy 248.92 68.58)
+			(xy 248.92 55.88) (xy 248.92 57.15)
 		)
 		(stroke
 			(width 0)
@@ -9136,16 +9146,6 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 68.58) (xy 248.92 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89585580-6e7e-4eac-bbe2-3df262dcd32c")
-	)
-	(wire
-		(pts
 			(xy 55.88 201.93) (xy 58.42 201.93)
 		)
 		(stroke
@@ -9433,16 +9433,6 @@
 			(type default)
 		)
 		(uuid "9cb404b7-f481-4146-8db8-b61ae53ce9a4")
-	)
-	(wire
-		(pts
-			(xy 248.92 81.28) (xy 248.92 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d650997-9f8f-425e-87a2-9997fc572730")
 	)
 	(wire
 		(pts
@@ -10233,6 +10223,16 @@
 			(type default)
 		)
 		(uuid "db983d0f-095a-45a4-b105-f8bf0da32c99")
+	)
+	(wire
+		(pts
+			(xy 248.92 68.58) (xy 248.92 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc583ae2-8ded-4874-979b-4342b784f39a")
 	)
 	(wire
 		(pts
@@ -22244,7 +22244,7 @@
 	(symbol
 		(lib_name "R_0R_0402_1")
 		(lib_id "antmicroResistors0402:R_0R_0402")
-		(at 240.03 77.47 270)
+		(at 240.03 62.23 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22254,7 +22254,7 @@
 		(fields_autoplaced yes)
 		(uuid "b92fa703-eb71-464f-b72d-475f021ed59e")
 		(property "Reference" "R3"
-			(at 242.57 73.66 90)
+			(at 242.57 58.42 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22264,7 +22264,7 @@
 			)
 		)
 		(property "Value" "R_0R_0402"
-			(at 227.33 57.15 0)
+			(at 227.33 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22275,7 +22275,7 @@
 			)
 		)
 		(property "Footprint" "antmicro-footprints:R_0402_1005Metric"
-			(at 224.79 57.15 0)
+			(at 224.79 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22286,7 +22286,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
-			(at 222.25 57.15 0)
+			(at 222.25 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22297,7 +22297,7 @@
 			)
 		)
 		(property "Description" "SMD Chip Resistor, Jumper, 0 ohm, 100 mW, 0402 [1005 Metric], Thick Film, General Purpose"
-			(at 207.01 57.15 0)
+			(at 207.01 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22307,7 +22307,7 @@
 			)
 		)
 		(property "MPN" "ERJ2GE0R00X"
-			(at 219.71 57.15 0)
+			(at 219.71 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22318,7 +22318,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 217.17 57.15 0)
+			(at 217.17 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22329,7 +22329,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 214.63 57.15 0)
+			(at 214.63 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22340,7 +22340,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 212.09 57.15 0)
+			(at 212.09 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22351,7 +22351,7 @@
 			)
 		)
 		(property "Val" "0R"
-			(at 242.57 76.2 90)
+			(at 242.57 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22361,7 +22361,7 @@
 			)
 		)
 		(property "Tolerance" "~"
-			(at 229.87 57.15 0)
+			(at 229.87 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22371,7 +22371,7 @@
 			)
 		)
 		(property "Current" "1A"
-			(at 209.55 57.15 0)
+			(at 209.55 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22399,7 +22399,7 @@
 	(symbol
 		(lib_name "+5V_1")
 		(lib_id "antmicropower:+5V")
-		(at 240.03 69.85 0)
+		(at 240.03 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22408,7 +22408,7 @@
 		(fields_autoplaced yes)
 		(uuid "bcc422da-39d3-4237-bdd1-f813f710eba7")
 		(property "Reference" "#PWR033"
-			(at 255.27 72.39 0)
+			(at 255.27 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22419,7 +22419,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 240.03 64.77 0)
+			(at 240.03 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22428,7 +22428,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 255.27 77.47 0)
+			(at 255.27 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22439,7 +22439,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 80.01 0)
+			(at 255.27 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22450,7 +22450,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 255.27 82.55 0)
+			(at 255.27 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22460,7 +22460,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 255.27 77.47 0)
+			(at 255.27 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22471,7 +22471,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 255.27 80.01 0)
+			(at 255.27 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22646,7 +22646,7 @@
 	(symbol
 		(lib_name "R_0R_0402_1")
 		(lib_id "antmicroResistors0402:R_0R_0402")
-		(at 248.92 77.47 270)
+		(at 248.92 62.23 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22656,7 +22656,7 @@
 		(fields_autoplaced yes)
 		(uuid "c01fc0a9-3433-4e3f-90d4-abde6a47caa4")
 		(property "Reference" "R4"
-			(at 251.46 73.66 90)
+			(at 251.46 58.42 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22666,7 +22666,7 @@
 			)
 		)
 		(property "Value" "R_0R_0402"
-			(at 236.22 57.15 0)
+			(at 236.22 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22677,7 +22677,7 @@
 			)
 		)
 		(property "Footprint" "antmicro-footprints:R_0402_1005Metric"
-			(at 233.68 57.15 0)
+			(at 233.68 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22688,7 +22688,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
-			(at 231.14 57.15 0)
+			(at 231.14 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22699,7 +22699,7 @@
 			)
 		)
 		(property "Description" "SMD Chip Resistor, Jumper, 0 ohm, 100 mW, 0402 [1005 Metric], Thick Film, General Purpose"
-			(at 215.9 57.15 0)
+			(at 215.9 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22709,7 +22709,7 @@
 			)
 		)
 		(property "MPN" "ERJ2GE0R00X"
-			(at 228.6 57.15 0)
+			(at 228.6 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22720,7 +22720,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 226.06 57.15 0)
+			(at 226.06 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22731,7 +22731,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 223.52 57.15 0)
+			(at 223.52 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22742,7 +22742,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 220.98 57.15 0)
+			(at 220.98 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22753,7 +22753,7 @@
 			)
 		)
 		(property "Val" "0R"
-			(at 251.46 76.2 90)
+			(at 251.46 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22763,7 +22763,7 @@
 			)
 		)
 		(property "Tolerance" "~"
-			(at 238.76 57.15 0)
+			(at 238.76 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22773,7 +22773,7 @@
 			)
 		)
 		(property "Current" "1A"
-			(at 218.44 57.15 0)
+			(at 218.44 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
