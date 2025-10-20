@@ -678,7 +678,7 @@
 	(net 501 "Net-(U801-V_{DD(UP)})")
 	(net 502 "Net-(BT801-+)")
 	(net 503 "Net-(D811-C)")
-	(net 504 "Net-(U802-SQW{slash}OUT)")
+	(net 504 "unconnected-(U802-SQW{slash}OUT-Pad7)")
 	(net 505 "Net-(U802-X1)")
 	(net 506 "Net-(U802-X2)")
 	(footprint "antmicro-footprints:R_0402_1005Metric"
@@ -929125,7 +929125,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.microcrystal.com/fileadmin/Media/Products/32kHz/Datasheet/CM7V-T1A.pdf"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -929138,7 +929138,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Crystal, 32.768 kHz, SMD, 3.2mm x 1.5mm, 12.5 pF, 20 ppm, CC7V-T1A"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -929146,6 +929146,76 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "CM7V-T1A-32.768kHz-12.5pF-20PPM-TC-QA"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "04fe2c57-1cf5-417a-ba08-9c9f545b542d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "Micro Crystal"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "47df0f2f-6e9a-4515-9159-b58d47d5a309")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Val" "32.768 kHz"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a16d8935-def2-451d-b9fc-285994b7840e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cc01f585-1951-4a91-a436-1ed6d0e26d0b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "13f96de3-4d90-4c08-b22b-dc85363dafd8")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -1068000,7 +1068070,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/DS1338-DS1338Z.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -1068013,7 +1068083,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Real-time clock/calendar,  1.71V-5.5V supply, I2C, SOIC-8"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -1068021,6 +1068091,62 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "DS1338Z-18+"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "494f2822-248e-4ea2-8086-7eb6b4a0fc8a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "Maxim Integrated Products"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "de9e1b97-8a2d-45e3-b0d3-f86b01265fac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b8c5ad28-76ec-4791-8287-fc1c7405a5a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "47de1bed-0258-4761-a2cf-141eaca2d7d4")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -1070564,9 +1070690,9 @@
 			(size 0.65 1.525)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net 504 "Net-(U802-SQW{slash}OUT)")
+			(net 504 "unconnected-(U802-SQW{slash}OUT-Pad7)")
 			(pinfunction "SQW/OUT")
-			(pintype "output")
+			(pintype "output+no_connect")
 			(uuid "bcf13c27-c37f-444e-bbd6-18fbf5e53023")
 		)
 		(pad "8" smd roundrect
@@ -1170736,7 +1170862,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/rb521s30t1-d.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -1170757,6 +1170883,62 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "RB521S30T1G"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a23737ba-0d21-4db6-93ba-8d91a44e99ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "ON Semiconductor"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "44ebc52f-ce78-4bea-9e3b-d96ddbc2a046")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "445de166-e0d0-4703-821b-cb2353eeddd6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "624cfc00-736a-491c-82dd-840c5ffe934c")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -1269373,7 +1269555,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/cr.pdf"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -1269386,7 +1269568,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "SMD Chip Resistor, 2.2 kohm, ± 1%, 62.5 mW, 0402 [1005 Metric], Thick Film, General Purpose"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -1269394,6 +1269576,90 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "CR0402-FX-2201GLF"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "477fccc9-8ad6-42ae-971e-b3f6442a72a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3bd58aca-b0b4-479e-b87b-28f51bd79591")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "05d345f2-8695-48bf-b485-1df3e469c59a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9c0f80b1-9b58-4295-a349-04d9eb8eb00f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Val" "2k2"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1efb5047-a4a4-40fd-8093-1e7e9bfd156c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7b9377cd-c1a2-47d1-ac4d-d1d836a6e934")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -1293304,7 +1293570,7 @@
 				(justify right top mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/products/productdetail?partno=GRM155R61H104KE14%23"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -1293317,7 +1293583,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "SMD Multilayer Ceramic Capacitor, 0.1 µF, 50 V, 0402 [1005 Metric], ± 10%, X5R, GRM Series"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -1293325,6 +1293591,104 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM155R61H104KE14D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0cf7dbe5-e395-4723-8a93-1b9dc45f76e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8bd4bb18-b937-4bcc-b08a-d376d0fd7801")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c205f897-8cee-4365-94cd-c125837ac0ca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e2b555eb-12dc-4843-a72f-9ada86b57ef9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Val" "100n"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a1cfabf9-cce9-4860-93b8-93e3688fd7b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "98870cfb-1b37-4dea-9675-764106440c3d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "17a28c1b-88c0-448c-8305-fbc1b319cc81")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -1358190,7 +1358554,7 @@
 		(property "Reference" "BT801"
 			(at -1.838478 -8.202439 0)
 			(layer "B.SilkS")
-			(uuid "839698ab-e891-416a-80ce-e939e52e0851")
+			(uuid "d34aa93e-9bf3-40a3-b9e6-7eb2e8de08c8")
 			(effects
 				(font
 					(size 0.7 0.7)
@@ -1358202,7 +1358566,7 @@
 		(property "Value" "Battery_Holder_MS621FE-FL11E"
 			(at -0.001 -6.2 45)
 			(layer "B.Fab")
-			(uuid "a31aacf6-ef06-436d-8a9a-08b51220951e")
+			(uuid "3cd5395c-e3f2-40e0-8fb5-2f7e44cfcc77")
 			(effects
 				(font
 					(size 0.7 0.7)
@@ -1358211,11 +1358575,11 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.sii.co.jp/en/me/datasheets/ms-rechargeable/ms621fe/"
 			(at 0 0 45)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "b90f70d4-062f-4126-b850-b0ab4b97ba40")
+			(uuid "35719800-6b8a-4b30-9ad5-aa672b7d5005")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1358224,14 +1358588,70 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Rechargeable Battery, Coin Cell, Single Cell, 3 V, Lithium Manganese Dioxide, 5.5 mAh, Button Cell"
 			(at 0 0 45)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "02afddfb-9334-4104-9343-9a7b2e822b87")
+			(uuid "71b19400-a5d8-407e-a577-deb36426b6d3")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "Seiko Instruments"
+			(at 0 0 225)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b56fe803-12df-4fa1-86a0-1db9a2f0f7a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "MS621FE-FL11E"
+			(at 0 0 225)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0a963325-8f8f-41c5-b771-50a1772fc1cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 0 0 225)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d3b47a54-1962-405a-bd6c-c83353ec2a4b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 0 0 225)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ac8cbffd-814b-4c24-ba56-3d7a1a1a7ab1")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
