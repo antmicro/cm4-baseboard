@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "9.0")
 	(general
-		(thickness 1.616)
+		(thickness 1.63)
 		(legacy_teardrops no)
 	)
 	(paper "A4")
@@ -46,17 +46,19 @@
 		(stackup
 			(layer "F.SilkS"
 				(type "Top Silk Screen")
+				(color "White")
 			)
 			(layer "F.Paste"
 				(type "Top Solder Paste")
 			)
 			(layer "F.Mask"
 				(type "Top Solder Mask")
-				(thickness 0.02)
+				(color "Black")
+				(thickness 0.01)
 			)
 			(layer "F.Cu"
 				(type "copper")
-				(thickness 0.018)
+				(thickness 0.035)
 			)
 			(layer "dielectric 1"
 				(type "prepreg")
@@ -115,17 +117,19 @@
 			)
 			(layer "B.Cu"
 				(type "copper")
-				(thickness 0.018)
+				(thickness 0.035)
 			)
 			(layer "B.Mask"
 				(type "Bottom Solder Mask")
-				(thickness 0.02)
+				(color "Black")
+				(thickness 0.01)
 			)
 			(layer "B.Paste"
 				(type "Bottom Solder Paste")
 			)
 			(layer "B.SilkS"
 				(type "Bottom Silk Screen")
+				(color "White")
 			)
 			(copper_finish "None")
 			(dielectric_constraints yes)
