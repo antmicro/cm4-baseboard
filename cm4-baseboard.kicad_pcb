@@ -1362709,7 +1362709,7 @@
 			(justify left top)
 		)
 	)
-	(gr_text "0.018 mm"
+	(gr_text "0.035 mm"
 		(at 106.171425 74.592 0)
 		(layer "Dwgs.User")
 		(uuid "4cf23e0c-fcad-43f5-a7e1-3d5e827dad46")
@@ -1362805,7 +1362805,7 @@
 			(justify left top)
 		)
 	)
-	(gr_text "0.02 mm"
+	(gr_text "0.01 mm"
 		(at 106.171425 78.198 0)
 		(layer "Dwgs.User")
 		(uuid "64ca62bd-c335-4764-a94d-a24f378d98d2")
@@ -1362937,7 +1362937,7 @@
 			(justify left top)
 		)
 	)
-	(gr_text "0.02 mm"
+	(gr_text "0.01 mm"
 		(at 106.171425 31.32 0)
 		(layer "Dwgs.User")
 		(uuid "90d55e1c-c84f-42c6-b2c1-991e25257db9")
@@ -1363273,7 +1363273,7 @@
 			(justify left top)
 		)
 	)
-	(gr_text "0.018 mm"
+	(gr_text "0.035 mm"
 		(at 106.171425 34.926 0)
 		(layer "Dwgs.User")
 		(uuid "c79e8a18-1bf1-413c-bbba-99ecff41cf85")
