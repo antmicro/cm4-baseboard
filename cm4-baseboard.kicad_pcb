@@ -111506,7 +111506,7 @@
 		(uuid "370ff882-adc2-4848-9aa1-2a8ade9a2786")
 		(at 74.867962 176.7165 90)
 		(property "Reference" "Y801"
-			(at 0 -1.4 270)
+			(at -1.9035 0.512038 0)
 			(layer "F.SilkS")
 			(uuid "07412b34-b426-4131-be0c-60f3ccf71ab8")
 			(effects
