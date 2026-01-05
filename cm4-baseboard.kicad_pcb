@@ -516500,7 +516500,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8502e187-0241-459f-8353-7482b073f71d")
@@ -516512,7 +516512,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6d1e6566-9da5-4dc1-a3b0-972cf87d06d3")
@@ -516617,7 +516617,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/fe8ee93e-5c9a-4215-bee6-0b79a7b26a0f")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_pos_files exclude_from_bom dnp)
+		(attr smd)
 		(fp_rect
 			(start -0.925 -0.47)
 			(end 0.925 0.47)
@@ -516752,7 +516752,7 @@
 			(uuid "8fd74161-914e-4de6-aef0-a024ae3f1c66")
 		)
 		(fp_text user "Author: Antmicro"
-			(at -0.95 4.169 270)
+			(at -0.95 4.169 90)
 			(layer "F.Fab")
 			(uuid "4f1ba08a-ff10-4bcc-8bc7-55bc2fdd3437")
 			(effects
@@ -516760,11 +516760,11 @@
 					(size 0.7 0.7)
 					(thickness 0.15)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(fp_text user "License: Apache-2.0"
-			(at -0.95 5.169 270)
+			(at -0.95 5.169 90)
 			(layer "F.Fab")
 			(uuid "a7c0f991-d069-4400-a788-fee2b8664d0c")
 			(effects
@@ -516772,11 +516772,11 @@
 					(size 0.7 0.7)
 					(thickness 0.15)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at -0.95 3.168 270)
+			(at -0.95 3.168 90)
 			(layer "F.Fab")
 			(uuid "f9c05e47-afc5-4c60-82b6-ae6f7f63f528")
 			(effects
@@ -516784,7 +516784,7 @@
 					(size 0.7 0.7)
 					(thickness 0.15)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(pad "1" smd roundrect
@@ -521209,7 +521209,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/6ea52768-4165-4489-928d-a1294ba74338")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd)
+		(attr smd exclude_from_bom dnp)
 		(fp_rect
 			(start -0.925 -0.47)
 			(end 0.925 0.47)

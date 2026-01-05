@@ -33288,9 +33288,9 @@
 		(at 306.07 34.29 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6ea52768-4165-4489-928d-a1294ba74338")
 		(property "Reference" "R242"
@@ -43538,12 +43538,12 @@
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "fe8ee93e-5c9a-4215-bee6-0b79a7b26a0f")
 		(property "Reference" "R240"
-			(at 306.07 44.45 0)
+			(at 311.15 41.402 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43610,7 +43610,7 @@
 			)
 		)
 		(property "Val" "0R"
-			(at 307.34 41.91 0)
+			(at 311.15 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
