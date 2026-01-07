@@ -16032,7 +16032,7 @@
 		(at 269.24 207.01 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "7b54f51f-6556-44e0-b0f8-4a819c4369ab")

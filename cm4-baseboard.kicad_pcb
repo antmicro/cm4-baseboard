@@ -1809,7 +1809,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/7f5d9784-70eb-466c-9499-c477debb8678")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.7 1.5)
 			(end -0.7 1.35)
@@ -38708,7 +38708,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17d8/7b54f51f-6556-44e0-b0f8-4a819c4369ab")
 		(sheetname "/Ethernet/")
 		(sheetfile "ethernet.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.927 -0.051)
 			(end -0.927 -0.351)
@@ -75230,7 +75230,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/2269c73f-2d2f-4381-917a-f5c0280fc8c9")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -1.45 -1.35)
 			(end -0.85 -1.35)
@@ -87919,7 +87919,7 @@
 		(path "/6e132e8a-be93-4f6c-b030-15293fb6e15c/4bf63870-5262-4852-ab59-0c9839d603cc")
 		(sheetname "/USB/")
 		(sheetfile "usb.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.927 -0.051)
 			(end -0.927 -0.351)
@@ -104369,7 +104369,7 @@
 		(path "/db597aea-6022-4be8-a5d9-f0f6712c4ff6/c01fc0a9-3433-4e3f-90d4-abde6a47caa4")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
-		(attr smd exclude_from_bom dnp)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(fp_rect
 			(start -0.925 -0.47)
 			(end 0.925 0.47)
@@ -106195,7 +106195,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/fff354cf-e5e4-4c4d-8ae5-18585f0d9325")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.277 -0.551)
 			(end -0.277 -0.75)
@@ -166618,7 +166618,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/17e6f35f-21bf-4912-92ba-d73c39cb4405")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -1.45 -1.35)
 			(end -0.85 -1.35)
@@ -168648,7 +168648,7 @@
 		(path "/6e132e8a-be93-4f6c-b030-15293fb6e15c/24bf2051-d333-4470-a2f0-bdbb26e49fe0")
 		(sheetname "/USB/")
 		(sheetfile "usb.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -1.635 1.634)
 			(end 1.634 1.634)
@@ -179697,7 +179697,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/cc9f925f-76bf-40dd-9045-0ffbefbf4313")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.277 -0.551)
 			(end -0.277 -0.75)
@@ -251554,7 +251554,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/a3b3b85f-790e-45cf-8032-dbde76b6b239")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.927 -0.051)
 			(end -0.927 -0.351)
@@ -275529,7 +275529,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/dd94a22e-945e-4a98-a247-7e3919cb6d42")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.927 -0.351)
 			(end -0.725 -0.551)
@@ -279891,7 +279891,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/ea2d4280-09ee-4c69-a24b-628ae3ad607d")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -1.45 -1.35)
 			(end -0.85 -1.35)
@@ -318170,7 +318170,7 @@
 		(path "/6e132e8a-be93-4f6c-b030-15293fb6e15c/8f90572b-21b4-4662-b781-169da374eb9a")
 		(sheetname "/USB/")
 		(sheetfile "usb.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.927 -0.051)
 			(end -0.927 -0.351)
@@ -365778,7 +365778,7 @@
 		(path "/db597aea-6022-4be8-a5d9-f0f6712c4ff6/ca71ced1-6134-4b18-8b84-a2e9af2eea7e")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
-		(attr smd exclude_from_pos_files)
+		(attr smd)
 		(fp_rect
 			(start -0.925 -0.47)
 			(end 0.925 0.47)
@@ -402788,7 +402788,7 @@
 		(path "/6e132e8a-be93-4f6c-b030-15293fb6e15c/6b9e6e06-3171-4068-9bc5-e831b1c0aeda")
 		(sheetname "/USB/")
 		(sheetfile "usb.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start 0.7 -1.5)
 			(end -0.7 -1.5)
@@ -448509,7 +448509,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/99da4cb8-32a0-43e6-be63-0d7b9f9a8878")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.277 -0.551)
 			(end -0.277 -0.75)
@@ -521457,7 +521457,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/6ea52768-4165-4489-928d-a1294ba74338")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom dnp)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(fp_rect
 			(start -0.925 -0.47)
 			(end 0.925 0.47)
@@ -521972,7 +521972,7 @@
 		(path "/db597aea-6022-4be8-a5d9-f0f6712c4ff6/3bf84ff2-b43f-4ae5-89f9-3911bf651a1f")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
-		(attr smd exclude_from_bom dnp)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(fp_rect
 			(start -0.925 -0.47)
 			(end 0.925 0.47)
@@ -555904,7 +555904,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/2f6d0849-f6e9-4f93-8d65-f65fd27f612a")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -1.45 -1.35)
 			(end -0.85 -1.35)
@@ -585844,7 +585844,7 @@
 		(path "/db597aea-6022-4be8-a5d9-f0f6712c4ff6/59f6e7b7-a39e-40d2-af41-45a31bb0f233")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
-		(attr smd exclude_from_pos_files)
+		(attr smd)
 		(fp_poly
 			(pts
 				(xy -0.925 -0.47) (xy 0.925 -0.47) (xy 0.925 0.47) (xy -0.925 0.47)
@@ -629899,7 +629899,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/4520224d-a390-402c-8cc1-2f153db4f0e0")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.277 -0.551)
 			(end -0.277 -0.75)
@@ -646633,7 +646633,7 @@
 		(path "/db597aea-6022-4be8-a5d9-f0f6712c4ff6/cd6f47af-ac4f-4c26-8401-52416f43466a")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
-		(attr smd exclude_from_pos_files)
+		(attr smd)
 		(fp_poly
 			(pts
 				(xy -0.925 -0.47) (xy 0.925 -0.47) (xy 0.925 0.47) (xy -0.925 0.47)
@@ -711379,7 +711379,7 @@
 		(path "/db597aea-6022-4be8-a5d9-f0f6712c4ff6/fd1a975f-e097-4632-b8c9-f47f324acdb6")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
-		(attr smd exclude_from_pos_files)
+		(attr smd)
 		(fp_rect
 			(start -0.925 -0.47)
 			(end 0.925 0.47)
@@ -765772,7 +765772,7 @@
 		(path "/db597aea-6022-4be8-a5d9-f0f6712c4ff6/daecd0d2-57c2-4bca-8a94-5e876fd5aad7")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
-		(attr smd exclude_from_pos_files)
+		(attr smd)
 		(fp_rect
 			(start -0.925 -0.47)
 			(end 0.925 0.47)
@@ -773392,7 +773392,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/69b432bc-8899-4ddb-bb02-754f556f67dd")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -1.45 -1.35)
 			(end -0.85 -1.35)
@@ -790507,7 +790507,7 @@
 		(path "/db597aea-6022-4be8-a5d9-f0f6712c4ff6/40944bc9-e1c9-4723-8224-848610de4794")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
-		(attr smd exclude_from_pos_files)
+		(attr smd)
 		(fp_rect
 			(start -0.925 -0.47)
 			(end 0.925 0.47)
@@ -857943,7 +857943,7 @@
 		(path "/6e132e8a-be93-4f6c-b030-15293fb6e15c/1d37cd47-3038-4d1d-8ac0-0d75966c8276")
 		(sheetname "/USB/")
 		(sheetfile "usb.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.927 0.051)
 			(end -0.927 0.351)
@@ -878110,7 +878110,7 @@
 		(path "/db597aea-6022-4be8-a5d9-f0f6712c4ff6/a586203b-8cb0-4dca-93b2-e48b7be35c5d")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
-		(attr smd exclude_from_pos_files)
+		(attr smd)
 		(fp_poly
 			(pts
 				(xy -0.925 0.47) (xy 0.925 0.47) (xy 0.925 -0.47) (xy -0.925 -0.47)
@@ -1002050,7 +1002050,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/b25338eb-3061-4958-a330-462aed32d2ac")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.927 0.051)
 			(end -0.927 0.351)
@@ -1068128,7 +1068128,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17e9/178ad1cc-96a6-42af-a1f4-f242887ec61e")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -1.651 1.651)
 			(end 1.648 1.651)
@@ -1083636,7 +1083636,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17e9/8502178c-e001-4c24-9e0b-f384efea10e4")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -1.651 1.651)
 			(end 1.648 1.651)
@@ -1168798,7 +1168798,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/8a6f3070-756b-46ac-8879-69d7faa41383")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.725 0.551)
 			(end -0.277 0.551)
@@ -1171665,7 +1171665,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17e9/48921819-5742-4570-a8a4-a474d2fb40ab")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -1.651 1.651)
 			(end 1.648 1.651)
@@ -1197444,7 +1197444,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17e9/9ac20e23-782a-41e0-b723-b1a2290be259")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -1.635 -1.634)
 			(end 1.634 -1.634)
@@ -1208010,7 +1208010,7 @@
 		(path "/6e132e8a-be93-4f6c-b030-15293fb6e15c/bb94e079-de1c-42b6-8077-349fdb1ebac5")
 		(sheetname "/USB/")
 		(sheetfile "usb.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.277 0.551)
 			(end -0.277 0.75)
@@ -1330339,7 +1330339,7 @@
 		(path "/db597aea-6022-4be8-a5d9-f0f6712c4ff6/493ea711-e0dd-4f7f-9f57-30c800c5ff37")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
-		(attr smd exclude_from_pos_files)
+		(attr smd)
 		(fp_rect
 			(start -0.925 0.47)
 			(end 0.925 -0.47)
@@ -1357764,11 +1357764,11 @@
 	(gr_line
 		(start 64.425 135.5)
 		(end 64.425 133.825)
+		(locked yes)
 		(stroke
 			(width 0.15)
 			(type default)
 		)
-		(locked yes)
 		(layer "F.SilkS")
 		(uuid "9f7f3ee4-5080-440b-ae31-472f7fbbc963")
 	)
