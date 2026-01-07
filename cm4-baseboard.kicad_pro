@@ -49,7 +49,7 @@
         "silk_text_upright": false,
         "zones": {
           "45_degree_only": true,
-          "min_clearance": 0.3
+          "min_clearance": 0.4
         }
       },
       "diff_pair_dimensions": [
@@ -290,10 +290,6 @@
         ],
         [
           "silk_overlap|95707895|132140809|5ce1f2e1-cbe4-4298-8fc5-e5b710cc5a9a|88120bf7-5c3d-48f0-be71-6be60f25f989",
-          ""
-        ],
-        [
-          "silk_overlap|96817962|119956500|3ab92dfc-1800-4caa-8ce3-2a1c09ca2f57|4fa81f13-a373-4746-a818-05b8e6603f32",
           ""
         ],
         [
