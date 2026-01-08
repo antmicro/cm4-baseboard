@@ -84350,7 +84350,7 @@
 		(path "/00000000-0000-0000-0000-00005fea17c4/fd41d8aa-db69-4d4a-a285-ebfb6204fee9")
 		(sheetname "/Compute module/")
 		(sheetfile "compute-module.kicad_sch")
-		(attr smd)
+		(attr smd exclude_from_bom dnp)
 		(fp_line
 			(start 0.22 0.35)
 			(end -0.22 0.35)
@@ -1357732,11 +1357732,11 @@
 	(gr_line
 		(start 64.425 135.5)
 		(end 64.425 133.825)
-		(locked yes)
 		(stroke
 			(width 0.15)
 			(type default)
 		)
+		(locked yes)
 		(layer "F.SilkS")
 		(uuid "9f7f3ee4-5080-440b-ae31-472f7fbbc963")
 	)

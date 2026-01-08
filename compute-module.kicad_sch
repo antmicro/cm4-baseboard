@@ -43410,9 +43410,9 @@
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "fd41d8aa-db69-4d4a-a285-ebfb6204fee9")
 		(property "Reference" "D207"
 			(at 312.42 24.13 90)
