@@ -2,17 +2,23 @@
 
 Copyright (c) 2024-2026 [Antmicro](https://www.antmicro.com)
 
+![image](https://img.shields.io/badge/View%20on-Antmicro%20Open%20Hardware%20Portal-332d37?style=flat-square)](https://openhardware.antmicro.com/boards/cm4-baseboard)
+
 ![CM4 Baseboard render](img/cm4-baseboard-render.png)
 
 ## Overview
 
 This project contains open hardware design files for a baseboard supporting System on Modules (SoMs) with Raspberry Pi Compute Module rev. 4.0 (CM4) pinout.
+The baseboard is also electrically compatible with Compute Module rev. 5.0 (CM5).
+Please note that the pins associated with CAM0 and DSI0 on the [CM4 module](https://www.raspberrypi.com/products/compute-module-4) were changed to USB 3.0 ports on the [CM5 module](https://www.raspberrypi.com/products/compute-module-5).
+Please refer to the schematics of the baseboard and respective compute modules for details.
+
 The design files were prepared in KiCad 9.x.
 
 ## Key features
 
-* Compatible with `Raspberry Pi CM4` (and `RPi CM4` compatible modules)
-* Extended features to support [Antmicro PolarFire SoM](https://github.com/antmicro/polarfire-som)
+* Compatible with Raspberry Pi CM4 and CM5 modules 
+* Includes extended features to support [Antmicro PolarFire SoM](https://github.com/antmicro/polarfire-som)
 * Compact size (107mm x 68mm)
 * Multiple power supply options (USB-PD, PoE, 9-15V DC Input Connector) with automatic switching between sources
 * M.2 (key-M) 2280 PCIe 2.0 x4 slot for NVMe storage
@@ -27,14 +33,16 @@ The design files were prepared in KiCad 9.x.
 * NFC transceiver (PN7160) with an external antenna connector
 * Expansion connector
 
+The baseboard is electrically compatible with the following video converters and accesories developed by Antmicro: 
+
+* [GMSL Deserializer Board](https://github.com/antmicro/gmsl-deserializer)
+* [SDI-MIPI Video Converter](https://github.com/antmicro/sdi-mipi-video-converter-hw)
+* [HDMI to MIPI CSI-2 Bridge](https://github.com/antmicro/hdmi-mipi-bridge)
+* [Composite Video to MIPI CSI-2 Bridge](https://github.com/antmicro/cvbs-mipi-bridge)
+
 ## Project structure
 
-The main project directory contains KiCad PCB project files, a LICENSE, and a README.
-The remaining files are stored in the following directories:
-
-* `img` - contains graphics for this README
-* `doc` - contains pdf schematics
-* `assets` - contains visual assets for showcasing this design on [Open Hardware Portal](https://openhardware.antmicro.com/boards/cm4-baseboard/?view=top-ortho&tab=features)
+The main directory contains KiCad PCB project files, the LICENSE, and this README, and the `img` directory contains graphics for this README.
 
 ## License
 
