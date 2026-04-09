@@ -2,7 +2,7 @@
 
 Copyright (c) 2024-2026 [Antmicro](https://www.antmicro.com)
 
-![image](https://img.shields.io/badge/View%20on-Antmicro%20Open%20Hardware%20Portal-332d37?style=flat-square)](https://openhardware.antmicro.com/boards/cm4-baseboard)
+[![image](https://img.shields.io/badge/View%20on-Antmicro%20Open%20Hardware%20Portal-332d37?style=flat-square)](https://openhardware.antmicro.com/boards/cm4-baseboard)
 
 ![CM4 Baseboard render](img/cm4-baseboard-render.png)
 
