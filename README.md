@@ -1,13 +1,13 @@
 # CM4 Baseboard
 
-Copyright (c) 2024 [Antmicro](https://www.antmicro.com)
+Copyright (c) 2024-2026 [Antmicro](https://www.antmicro.com)
 
 ![CM4 Baseboard render](img/cm4-baseboard-render.png)
 
 ## Overview
 
 This project contains open hardware design files for a baseboard supporting System on Modules (SoMs) with Raspberry Pi Compute Module rev. 4.0 (CM4) pinout.
-The design files were prepared in KiCad 7.x.
+The design files were prepared in KiCad 9.x.
 
 ## Key features
 
