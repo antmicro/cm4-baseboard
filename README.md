@@ -33,7 +33,7 @@ The design files were prepared in KiCad 9.x.
 * NFC transceiver (PN7160) with an external antenna connector
 * Expansion connector
 
-The baseboard is electrically compatible with the following video converters and accesories developed by Antmicro: 
+The baseboard is electrically compatible with the following video converters and accessories developed by Antmicro: 
 
 * [GMSL Deserializer Board](https://github.com/antmicro/gmsl-deserializer)
 * [SDI-MIPI Video Converter](https://github.com/antmicro/sdi-mipi-video-converter-hw)
